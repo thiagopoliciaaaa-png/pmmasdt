@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estatuto PMMA — Material Premium | @proftholiveira</title>
+<meta name="description" content="Material premium para concurso PMMA - Estatuto dos Policiais Militares do Maranhão. Por @proftholiveira">
+<style>
+:root{
+  --bg:#07091a;
+  --bg2:#0d1020;
+  --card:#111827;
+  --card2:#141c2e;
+  --border:#1f2937;
+  --border2:#2a3550;
+  --green:#16a34a;
+  --green2:#22c55e;
+  --green3:#14532d;
+  --gold:#d4a017;
+  --gold2:#f59e0b;
+  --red:#dc2626;
+  --red2:#7f1d1d;
+  --blue:#2563eb;
+  --blue2:#3b82f6;
+  --text:#e2e8f0;
+  --muted:#9ca3af;
+  --dim:#6b7280;
+  --white:#fff;
+  --font:'Segoe UI',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.7;overflow-x:hidden}
+a{color:var(--green2);text-decoration:none}
+a:hover{color:var(--gold2)}
+strong{color:var(--white)}
+
+/* PROGRESS BAR */
+#read-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--green),var(--gold2));width:0%;z-index:9999;transition:width .1s}
+
+/* NAVIGATION */
+#navbar{position:fixed;top:3px;left:0;right:0;z-index:999;background:rgba(7,9,26,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border2);padding:0 1.5rem}
+.nav-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-brand{font-weight:800;font-size:1.1rem;color:var(--gold2);letter-spacing:1px;white-space:nowrap}
+.nav-brand span{color:var(--green2)}
+.nav-links{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav-links a{padding:.4rem .8rem;border-radius:6px;font-size:.82rem;font-weight:600;color:var(--muted);transition:all .2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{background:var(--green3);color:var(--white)}
+.nav-instagram{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045)!important;color:var(--white)!important;border-radius:6px;padding:.4rem .9rem!important}
+.nav-instagram:hover{opacity:.85}
+#hamburger{display:none;background:none;border:1px solid var(--border2);padding:.5rem;border-radius:6px;cursor:pointer;color:var(--text)}
+#mobile-menu{display:none;position:fixed;top:63px;left:0;right:0;background:rgba(7,9,26,.98);padding:1rem;z-index:998;border-bottom:1px solid var(--border2)}
+#mobile-menu a{display:block;padding:.7rem 1rem;border-radius:6px;color:var(--muted);font-weight:600;margin-bottom:.3rem}
+#mobile-menu a:hover{background:var(--card);color:var(--white)}
+
+/* HERO */
+#inicio{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:6rem 1.5rem 4rem;background:radial-gradient(ellipse at top,#0d1f3c 0%,var(--bg) 70%)}
+.hero-inner{max-width:860px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:var(--green3);border:1px solid var(--green);color:var(--green2);font-size:.8rem;font-weight:700;padding:.4rem 1rem;border-radius:99px;margin-bottom:1.5rem;letter-spacing:1px}
+.hero-title{font-size:clamp(1.8rem,5vw,3rem);font-weight:900;line-height:1.2;color:var(--white);margin-bottom:1rem;text-transform:uppercase;letter-spacing:2px}
+.hero-title span{color:var(--gold2)}
+.hero-subtitle{font-size:1.05rem;color:var(--muted);max-width:640px;margin:0 auto 2rem}
+.hero-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-bottom:2.5rem}
+.hero-tag{background:var(--card);border:1px solid var(--border2);padding:.35rem .9rem;border-radius:8px;font-size:.82rem;color:var(--muted)}
+.hero-tag strong{color:var(--gold2)}
+.hero-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-bottom:2rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:8px;font-weight:700;font-size:.9rem;transition:all .25s;cursor:pointer;border:none;text-decoration:none}
+.btn-primary{background:var(--green);color:var(--white)}
+.btn-primary:hover{background:var(--green2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(22,163,74,.4);color:var(--white)}
+.btn-gold{background:var(--gold);color:#000}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px);color:#000}
+.btn-outline{background:transparent;color:var(--text);border:1px solid var(--border2)}
+.btn-outline:hover{background:var(--card2);border-color:var(--green)}
+.btn-whatsapp{background:#25d366;color:var(--white)}
+.btn-whatsapp:hover{background:#1ebe5e;transform:translateY(-2px);color:var(--white)}
+.btn-youtube{background:#ff0000;color:var(--white)}
+.btn-youtube:hover{background:#cc0000;transform:translateY(-2px);color:var(--white)}
+.hero-author{font-size:.85rem;color:var(--dim)}
+.hero-author a{color:var(--gold2);font-weight:700}
+
+/* SECTIONS */
+.section{padding:5rem 1.5rem;max-width:1100px;margin:0 auto}
+.section-header{text-align:center;margin-bottom:3rem}
+.section-badge{display:inline-block;background:var(--green3);border:1px solid var(--green);color:var(--green2);font-size:.75rem;font-weight:700;padding:.3rem .9rem;border-radius:99px;margin-bottom:.8rem;letter-spacing:1px;text-transform:uppercase}
+.section-title{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;color:var(--white);margin-bottom:.8rem;text-transform:uppercase;letter-spacing:1px}
+.section-title span{color:var(--gold2)}
+.section-desc{color:var(--muted);max-width:640px;margin:0 auto;font-size:.95rem}
+.section-divider{max-width:1100px;margin:0 auto 3rem;border:none;border-top:1px solid var(--border);padding-top:3rem}
+
+/* MODULE MINI NAV */
+.module-nav{background:var(--card);border:1px solid var(--border2);border-radius:12px;padding:1.2rem 1.5rem;margin-bottom:2.5rem}
+.module-nav-title{font-size:.8rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:.8rem}
+.module-nav-links{display:flex;flex-wrap:wrap;gap:.5rem}
+.module-nav-links a{background:var(--bg2);border:1px solid var(--border);padding:.3rem .8rem;border-radius:6px;font-size:.82rem;color:var(--muted);font-weight:600;transition:all .2s}
+.module-nav-links a:hover{background:var(--green3);border-color:var(--green);color:var(--white)}
+.module-nav-links a.studied{background:var(--green3);border-color:var(--green);color:var(--green2)}
+
+/* CHAPTER DIVIDER */
+.chapter-header{background:linear-gradient(135deg,var(--green3),#0f2c1a);border:1px solid var(--green);border-radius:12px;padding:1.5rem 2rem;margin-bottom:2rem;margin-top:3rem}
+.chapter-header h2{font-size:1.3rem;font-weight:900;color:var(--green2);text-transform:uppercase;letter-spacing:2px;margin-bottom:.3rem}
+.chapter-header p{color:var(--muted);font-size:.9rem}
+
+/* ARTICLE CARD */
+.art-card{background:var(--card);border:1px solid var(--border2);border-radius:14px;margin-bottom:2rem;overflow:hidden;transition:border-color .25s}
+.art-card:hover{border-color:var(--green)}
+.art-card.studied{border-color:var(--green)!important;box-shadow:0 0 0 1px var(--green) inset}
+.art-card-head{background:linear-gradient(135deg,var(--card2),#0e1628);padding:1.2rem 1.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-bottom:1px solid var(--border)}
+.art-num{background:var(--green);color:var(--white);font-weight:900;font-size:.9rem;padding:.35rem .9rem;border-radius:8px;white-space:nowrap}
+.art-title-text{font-size:1.05rem;font-weight:700;color:var(--white);flex:1}
+.btn-estudado{background:var(--bg2);border:1px solid var(--border2);color:var(--dim);font-size:.78rem;font-weight:600;padding:.4rem .9rem;border-radius:8px;cursor:pointer;transition:all .2s}
+.btn-estudado:hover{border-color:var(--green);color:var(--green2)}
+.btn-estudado.done{background:var(--green3);border-color:var(--green);color:var(--green2)}
+.art-body{padding:1.5rem}
+
+/* BLOCK TYPES */
+.block{border-radius:10px;padding:1.2rem 1.5rem;margin-bottom:1.2rem}
+.block-head{display:flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:.8rem}
+.block-lei{background:#070e1a;border:1px solid #1a3050;border-left:4px solid var(--blue2)}
+.block-lei .block-head{color:var(--blue2)}
+.block-lei .lei-text{font-size:.95rem;color:#cbd5e1;font-style:italic;line-height:1.9}
+.block-lei .lei-text p{margin-bottom:.6rem}
+.block-lei .lei-text p:last-child{margin-bottom:0}
+.block-lei .lei-text strong{color:var(--white);font-style:normal}
+.block-lei .inciso{padding-left:1.5rem;margin-bottom:.45rem}
+.block-lei .par{padding-left:.5rem;margin-top:1.1rem;padding-top:.6rem;border-top:1px dashed rgba(59,130,246,.18)}
+.block-comentario{background:#071a0e;border:1px solid #163524;border-left:4px solid var(--green)}
+.block-comentario .block-head{color:var(--green2)}
+.block-situacao{background:#1a130a;border:1px solid #3a2a0a;border-left:4px solid var(--gold)}
+.block-situacao .block-head{color:var(--gold2)}
+.block-bizu{background:linear-gradient(135deg,#0f1c2e,#0a1520);border:1px solid var(--blue);border-left:4px solid var(--blue2)}
+.block-bizu .block-head{color:var(--blue2)}
+.block-bizu .bizu-text{font-size:1.05rem;font-weight:700;color:var(--white);letter-spacing:.5px}
+.block-pegadinha{background:#1a0a0a;border:1px solid #4a1515;border-left:4px solid var(--red)}
+.block-pegadinha .block-head{color:#f87171}
+.block-revisao{background:var(--card2);border:1px solid var(--border2);border-left:4px solid var(--gold)}
+.block-revisao .block-head{color:var(--gold2)}
+.block-revisao ol{padding-left:1.2rem;color:var(--muted)}
+.block-revisao ol li{margin-bottom:.4rem;font-style:italic}
+
+/* TABLES */
+.section-tables .table-wrap{overflow-x:auto;margin-bottom:2.5rem}
+.table-title{font-size:1rem;font-weight:800;color:var(--gold2);margin-bottom:.8rem;text-transform:uppercase;letter-spacing:1px;display:flex;align-items:center;gap:.5rem}
+.premium-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;min-width:600px}
+.premium-table thead tr{background:linear-gradient(135deg,#0f2c1a,#163524)}
+.premium-table thead th{padding:.9rem 1.1rem;text-align:left;font-size:.82rem;font-weight:800;color:var(--green2);text-transform:uppercase;letter-spacing:.8px;border-bottom:2px solid var(--green)}
+.premium-table tbody tr{border-bottom:1px solid var(--border)}
+.premium-table tbody tr:hover{background:var(--card2)}
+.premium-table td{padding:.85rem 1.1rem;font-size:.88rem;color:var(--text);vertical-align:top;line-height:1.5}
+.premium-table td strong{color:var(--gold2)}
+.premium-table .td-green{color:var(--green2);font-weight:700}
+.premium-table .td-gold{color:var(--gold2);font-weight:700}
+.premium-table .td-red{color:#f87171;font-weight:700}
+.premium-table .td-blue{color:var(--blue2);font-weight:700}
+.premium-table .row-green{background:rgba(22,163,74,.06)}
+.premium-table .row-gold{background:rgba(212,160,23,.06)}
+.premium-table .row-blue{background:rgba(37,99,235,.06)}
+.premium-table .row-red{background:rgba(220,38,38,.06)}
+.premium-table .row-head{background:linear-gradient(135deg,var(--card2),#0e1628)!important}
+.premium-table .row-head td{font-weight:800;color:var(--white);font-size:.9rem}
+
+/* ESCALA HIERARQUICA */
+.escala-table{width:100%;border-collapse:collapse;background:var(--card);min-width:500px}
+.escala-table thead tr{background:linear-gradient(135deg,#0f2c1a,#163524)}
+.escala-table thead th{padding:.8rem 1rem;font-size:.8rem;font-weight:800;color:var(--green2);text-transform:uppercase;letter-spacing:.8px;border-bottom:2px solid var(--green);text-align:left}
+.escala-table tbody tr{border-bottom:1px solid var(--border)}
+.escala-table td{padding:.75rem 1rem;font-size:.87rem;color:var(--text);vertical-align:middle;line-height:1.4}
+.escala-table .esc-circulo-of{background:rgba(37,99,235,.08);color:var(--blue2);font-weight:800;font-size:.82rem;text-transform:uppercase;text-align:center;letter-spacing:1px}
+.escala-table .esc-circulo-pe{background:rgba(212,160,23,.08);color:var(--gold2);font-weight:800;font-size:.82rem;text-transform:uppercase;text-align:center;letter-spacing:1px}
+.escala-table .esc-circulo-pr{background:rgba(22,163,74,.08);color:var(--green2);font-weight:800;font-size:.82rem;text-transform:uppercase;text-align:center;letter-spacing:1px}
+.esc-sub-of{color:var(--blue2)}
+.esc-sub-pe{color:var(--gold2)}
+.esc-sub-pr{color:var(--green2)}
+.esc-graus{color:var(--white);font-weight:600}
+
+/* QUIZ */
+#questoes{padding:5rem 1.5rem;max-width:900px;margin:0 auto}
+.painel-desempenho{background:var(--card);border:1px solid var(--border2);border-radius:14px;padding:1.5rem;margin-bottom:2.5rem}
+.painel-title{font-size:1rem;font-weight:800;color:var(--white);margin-bottom:1.2rem;text-transform:uppercase;letter-spacing:1px}
+.painel-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:1rem;margin-bottom:1.2rem}
+.stat-box{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:1rem;text-align:center}
+.stat-num{font-size:2rem;font-weight:900;color:var(--white);line-height:1}
+.stat-label{font-size:.75rem;color:var(--muted);margin-top:.3rem;text-transform:uppercase;letter-spacing:.5px}
+.stat-acerto .stat-num{color:var(--green2)}
+.stat-erro .stat-num{color:#f87171}
+.stat-percent .stat-num{color:var(--gold2)}
+.classificacao-box{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:1rem 1.5rem;text-align:center}
+.classificacao-label{font-size:.8rem;color:var(--muted);margin-bottom:.3rem;text-transform:uppercase;letter-spacing:.5px}
+.classificacao-valor{font-size:1.1rem;font-weight:800;color:var(--gold2)}
+.btn-revisar-erros{background:var(--red2);border:1px solid var(--red);color:var(--white);font-size:.82rem;font-weight:700;padding:.5rem 1rem;border-radius:8px;cursor:pointer;display:none;margin-top:.8rem}
+.btn-revisar-erros:hover{background:var(--red)}
+
+.q-card{background:var(--card);border:1px solid var(--border2);border-radius:14px;margin-bottom:2rem;overflow:hidden;transition:all .3s}
+.q-head{background:var(--card2);padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;border-bottom:1px solid var(--border)}
+.q-num{font-weight:800;color:var(--white);font-size:.9rem}
+.q-nivel-medio{background:#1a2e3a;border:1px solid #2a4a5a;color:var(--blue2);font-size:.75rem;font-weight:700;padding:.25rem .7rem;border-radius:6px;text-transform:uppercase}
+.q-nivel-dificil{background:#2a0a0a;border:1px solid #5a1a1a;color:#f87171;font-size:.75rem;font-weight:700;padding:.25rem .7rem;border-radius:6px;text-transform:uppercase}
+.q-body{padding:1.5rem}
+.q-text{font-size:.97rem;color:var(--text);line-height:1.75;margin-bottom:1.5rem;font-style:italic;border-left:3px solid var(--border2);padding-left:1rem}
+.q-btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.q-btn{padding:.7rem 2rem;border-radius:8px;font-weight:800;font-size:.95rem;cursor:pointer;border:2px solid;transition:all .2s;flex:1;min-width:120px}
+.q-btn-c{background:rgba(22,163,74,.1);border-color:var(--green);color:var(--green2)}
+.q-btn-e{background:rgba(220,38,38,.1);border-color:var(--red);color:#f87171}
+.q-btn-c:hover:not(:disabled){background:var(--green);color:var(--white)}
+.q-btn-e:hover:not(:disabled){background:var(--red);color:var(--white)}
+.q-btn:disabled{cursor:not-allowed;opacity:.6}
+.q-btn.acertou-c{background:var(--green)!important;color:var(--white)!important;border-color:var(--green)!important}
+.q-btn.acertou-e{background:var(--red)!important;color:var(--white)!important;border-color:var(--red)!important}
+.q-btn.errou{background:rgba(220,38,38,.15)!important;border-color:var(--red)!important;color:#f87171!important;opacity:.8!important}
+.q-btn.correto-nao-escolhido{background:rgba(22,163,74,.15)!important;border-color:var(--green)!important;color:var(--green2)!important;opacity:.8!important}
+
+.q-feedback{display:none;margin-top:1.5rem;border-radius:10px;overflow:hidden;border:1px solid var(--border)}
+.q-resultado{padding:.8rem 1.2rem;font-weight:800;font-size:1rem;letter-spacing:.5px}
+.q-resultado.acerto{background:var(--green3);color:var(--green2);border-bottom:1px solid var(--green)}
+.q-resultado.erro{background:var(--red2);color:#f87171;border-bottom:1px solid var(--red)}
+.q-gabarito{background:var(--card2);padding:1.5rem}
+.gab-item{display:flex;gap:.8rem;margin-bottom:1rem;align-items:flex-start}
+.gab-item:last-child{margin-bottom:0}
+.gab-icon{font-size:1.1rem;flex-shrink:0;margin-top:.1rem}
+.gab-item p{font-size:.9rem;color:var(--text);line-height:1.65}
+.gab-item p strong{color:var(--gold2)}
+.gab-artigo{display:block;background:#07090e;border:1px solid var(--blue2);border-left:3px solid var(--blue2);border-radius:8px;padding:.9rem 1rem;font-size:.88rem;color:#cbd5e1;font-style:italic;margin-top:.5rem;line-height:1.75}
+
+/* REVISAO FINAL */
+#revisao{padding:5rem 1.5rem;max-width:1100px;margin:0 auto}
+.revisao-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:3rem}
+@media(max-width:768px){.revisao-grid{grid-template-columns:1fr}}
+.checklist-card{background:var(--card);border:1px solid var(--border2);border-radius:14px;padding:1.5rem}
+.checklist-title{font-size:1rem;font-weight:800;color:var(--white);margin-bottom:1.2rem;display:flex;align-items:center;gap:.5rem}
+.check-item{display:flex;align-items:center;gap:.7rem;padding:.55rem .5rem;border-bottom:1px solid var(--border);cursor:pointer;transition:background .2s;border-radius:8px}
+.check-item:hover{background:var(--card2)}
+.check-item input[type=checkbox]{width:18px;height:18px;accent-color:var(--green2);cursor:pointer}
+.check-item label{font-size:.88rem;color:var(--muted);cursor:pointer}
+.check-item.checked label{text-decoration:line-through;color:var(--dim)}
+
+.frases-card{background:var(--card);border:1px solid var(--border2);border-radius:14px;padding:1.5rem;margin-bottom:2rem}
+.frases-title{font-size:1rem;font-weight:800;color:var(--white);margin-bottom:1.2rem;display:flex;align-items:center;gap:.5rem}
+.frase-item{display:flex;gap:.8rem;padding:.7rem;border-bottom:1px solid var(--border);align-items:flex-start}
+.frase-num{background:var(--green3);color:var(--green2);font-size:.75rem;font-weight:800;padding:.25rem .55rem;border-radius:6px;flex-shrink:0;margin-top:.1rem}
+.frase-text{font-size:.87rem;color:var(--text);line-height:1.55}
+.frase-text strong{color:var(--gold2)}
+
+.pegadinhas-card{background:var(--card);border:1px solid var(--border2);border-radius:14px;padding:1.5rem;margin-bottom:2rem}
+.pegad-item{background:#1a0a0a;border:1px solid #4a1515;border-radius:8px;padding:1rem;margin-bottom:.8rem;display:flex;gap:.8rem}
+.pegad-icon{color:#f87171;flex-shrink:0;font-size:1.1rem}
+.pegad-text{font-size:.87rem;color:var(--text);line-height:1.55}
+.pegad-text strong{color:#f87171}
+
+/* PROMO BANNERS */
+.promo-banner{border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem}
+.promo-yt{background:linear-gradient(135deg,#1a0808,#2a0f0f);border:1px solid #5a1a1a}
+.promo-wa{background:linear-gradient(135deg,#071a0f,#0a2a18);border:1px solid var(--green)}
+.promo-title{font-size:1rem;font-weight:800;color:var(--white);margin-bottom:.3rem}
+.promo-desc{font-size:.85rem;color:var(--muted)}
+
+/* FOOTER */
+footer{background:var(--bg2);border-top:1px solid var(--border2);padding:3rem 1.5rem 2rem;text-align:center}
+.footer-inner{max-width:700px;margin:0 auto}
+.footer-logo{font-size:1.5rem;font-weight:900;color:var(--gold2);margin-bottom:.5rem;letter-spacing:2px}
+.footer-sub{color:var(--muted);font-size:.9rem;margin-bottom:1.5rem}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-bottom:1.5rem}
+.footer-links a{background:var(--card);border:1px solid var(--border2);padding:.4rem .9rem;border-radius:8px;font-size:.82rem;color:var(--muted);transition:all .2s}
+.footer-links a:hover{background:var(--green3);border-color:var(--green);color:var(--white)}
+.footer-author{font-size:.8rem;color:var(--dim)}
+.footer-author a{color:var(--gold2)}
+
+/* FLOATING */
+.float-group{position:fixed;bottom:2rem;right:1.5rem;display:flex;flex-direction:column;gap:.7rem;z-index:800}
+.float-btn{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;cursor:pointer;transition:all .3s;border:none;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.float-top{background:var(--card2);border:1px solid var(--border2);color:var(--muted);display:none}
+.float-top:hover{background:var(--green);color:var(--white)}
+.float-wa{background:#25d366;color:var(--white)}
+.float-wa:hover{background:#1ebe5e;transform:scale(1.1)}
+.float-yt{background:#ff0000;color:var(--white)}
+.float-yt:hover{background:#cc0000;transform:scale(1.1)}
+.float-ig{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:var(--white)}
+.float-ig:hover{opacity:.85;transform:scale(1.1)}
+
+/* SCROLL TOP BTN */
+#btn-top{position:fixed;bottom:2rem;left:1.5rem;width:44px;height:44px;background:var(--card2);border:1px solid var(--border2);border-radius:50%;display:none;align-items:center;justify-content:center;color:var(--muted);cursor:pointer;z-index:800;font-size:1.2rem;transition:all .3s}
+#btn-top:hover{background:var(--green);color:var(--white)}
+
+/* TAGS */
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;margin-right:.3rem;margin-bottom:.3rem}
+.tag-green{background:var(--green3);color:var(--green2);border:1px solid var(--green)}
+.tag-gold{background:rgba(212,160,23,.15);color:var(--gold2);border:1px solid var(--gold)}
+.tag-red{background:rgba(220,38,38,.15);color:#f87171;border:1px solid var(--red)}
+.tag-blue{background:rgba(37,99,235,.15);color:var(--blue2);border:1px solid var(--blue)}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .nav-links{display:none}
+  #hamburger{display:flex}
+  .art-card-head{flex-direction:column;align-items:flex-start}
+  .q-btns{flex-direction:column}
+  .promo-banner{flex-direction:column;text-align:center}
+  .premium-table{font-size:.8rem}
+  .premium-table th,.premium-table td{padding:.6rem .8rem}
+}
+@media(max-width:480px){
+  .hero-title{font-size:1.6rem}
+  .section-title{font-size:1.3rem}
+  .art-body{padding:1rem}
+  .block{padding:1rem}
+}
+
+/* ALERT BOX */
+.alert-box{background:rgba(212,160,23,.08);border:1px solid var(--gold);border-radius:10px;padding:1rem 1.5rem;margin-bottom:1.5rem;font-size:.88rem;color:var(--muted)}
+.alert-box strong{color:var(--gold2)}
+
+/* CADETE TABLE inside Art 19 */
+.escala-wrap{overflow-x:auto;margin:1rem 0 0}
+
+/* HIGHLIGHT */
+mark{background:rgba(212,160,23,.2);color:var(--gold2);padding:.1rem .3rem;border-radius:3px}
+</style>
+</head>
+<body>
+<div id="read-progress"></div>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-brand">PMMA <span>⚔</span> PREMIUM</div>
+    <nav class="nav-links">
+      <a href="#inicio">Início</a>
+      <a href="#modulo">Módulo Teórico</a>
+      <a href="#tabelas">Tabelas</a>
+      <a href="#questoes">Questões</a>
+      <a href="#revisao">Revisão</a>
+      <a href="https://www.instagram.com/proftholiveira/" target="_blank" class="nav-instagram">@proftholiveira</a>
+    </nav>
+    <button id="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+</nav>
+<div id="mobile-menu">
+  <a href="#inicio" onclick="toggleMenu()">🏠 Início</a>
+  <a href="#modulo" onclick="toggleMenu()">📚 Módulo Teórico</a>
+  <a href="#tabelas" onclick="toggleMenu()">📊 Tabelas</a>
+  <a href="#questoes" onclick="toggleMenu()">✏️ Questões</a>
+  <a href="#revisao" onclick="toggleMenu()">🎯 Revisão Final</a>
+  <a href="https://www.instagram.com/proftholiveira/" target="_blank">📸 @proftholiveira</a>
+</div>
+
+<!-- HERO -->
+<section id="inicio">
+  <div class="hero-inner">
+    <div class="hero-badge">⚔ CONCURSO PMMA · MATERIAL PREMIUM</div>
+    <h1 class="hero-title">ESTATUTO DOS<br><span>POLICIAIS MILITARES</span><br>DO MARANHÃO</h1>
+    <p class="hero-subtitle">Generalidades, Hierarquia, Disciplina e Precedência — estudo artigo por artigo com letra da lei, comentários doutrinários, exemplos práticos e questões estilo CEBRASPE.</p>
+    <div class="hero-meta">
+      <div class="hero-tag"><strong>Concurso:</strong> PMMA</div>
+      <div class="hero-tag"><strong>Conteúdo:</strong> Arts. 1º a 7º e 17 a 24</div>
+      <div class="hero-tag"><strong>Banca:</strong> Cebraspe</div>
+      <div class="hero-tag"><strong>Questões:</strong> 10 Certo ou Errado</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#modulo" class="btn btn-primary">⚔ COMEÇAR ESTUDO</a>
+      <a href="#questoes" class="btn btn-gold">✏️ IR PARA QUESTÕES</a>
+      <a href="https://youtu.be/rMO0iAtB7F8" target="_blank" class="btn btn-youtube">▶ ASSISTIR AULA GRATUITA</a>
+      <a href="https://chat.whatsapp.com/G1moloKqmqYE4gqTon3N7R?s=cl&p=i&ilr=4&amv=1" target="_blank" class="btn btn-whatsapp">💬 ENTRAR NO GRUPO PMMA</a>
+    </div>
+    <div class="hero-author">Material criado por <a href="https://www.instagram.com/proftholiveira/" target="_blank">@proftholiveira</a> · Professor Thiago Oliveira</div>
+  </div>
+</section>
+
+<!-- PROMO BANNERS -->
+<div style="max-width:1100px;margin:0 auto;padding:0 1.5rem 2rem">
+  <div class="promo-banner promo-yt">
+    <div>
+      <div class="promo-title">▶ Aula Gratuita no YouTube</div>
+      <div class="promo-desc">Assista também à aula gratuita do Professor Thiago Oliveira sobre o conteúdo.</div>
+    </div>
+    <a href="https://youtu.be/rMO0iAtB7F8" target="_blank" class="btn btn-youtube">ASSISTIR AULA GRATUITA</a>
+  </div>
+  <div class="promo-banner promo-wa">
+    <div>
+      <div class="promo-title">💬 Grupo de Estudos PMMA</div>
+      <div class="promo-desc">Quer receber mais materiais, questões e orientações para o concurso da PMMA? Entre no grupo de estudos do Professor Thiago Oliveira.</div>
+    </div>
+    <a href="https://chat.whatsapp.com/G1moloKqmqYE4gqTon3N7R?s=cl&p=i&ilr=4&amv=1" target="_blank" class="btn btn-whatsapp">ENTRAR NO GRUPO DE ESTUDOS PMMA</a>
+  </div>
+</div>
+
+<!-- MODULE THEORY -->
+<section id="modulo">
+  <div class="section" style="padding-top:1rem">
+    <div class="section-header">
+      <div class="section-badge">📚 MÓDULO TEÓRICO PREMIUM</div>
+      <h2 class="section-title">ESTUDO <span>ARTIGO POR ARTIGO</span></h2>
+      <p class="section-desc">Letra da lei na íntegra, comentário doutrinário, situação fática, bizu de memorização e pegadinha de prova para cada artigo.</p>
+    </div>
+
+    <!-- MINI NAV -->
+    <div class="module-nav">
+      <div class="module-nav-title">🔗 Navegação Rápida — Clique no artigo</div>
+      <div class="module-nav-links" id="mini-nav">
+        <a href="#art1">Art. 1º</a><a href="#art2">Art. 2º</a><a href="#art3">Art. 3º</a>
+        <a href="#art4">Art. 4º</a><a href="#art5">Art. 5º</a><a href="#art6">Art. 6º</a>
+        <a href="#art7">Art. 7º</a><a href="#art17">Art. 17</a><a href="#art18">Art. 18</a>
+        <a href="#art19">Art. 19</a><a href="#art20">Art. 20</a><a href="#art21">Art. 21</a>
+        <a href="#art22">Art. 22</a><a href="#art23">Art. 23</a><a href="#art24">Art. 24</a>
+      </div>
+    </div>
+
+    <!-- TÍTULO I -->
+    <div class="chapter-header">
+      <h2>📜 TÍTULO I — GENERALIDADES</h2>
+      <p>Arts. 1º a 7º · Lei do Estatuto dos Policiais Militares do Maranhão</p>
+    </div>
+
+    <!-- ART 1 -->
+    <div class="art-card" id="art1">
+      <div class="art-card-head">
+        <span class="art-num">Art. 1º</span>
+        <span class="art-title-text">Objeto do Estatuto — Situação, Obrigações, Direitos, Deveres e Prerrogativas</span>
+        <button class="btn-estudado" id="btn-art1" onclick="marcarEstudado('art1')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 1º - Esta Lei regula a <strong>situação, obrigações, direitos, deveres e prerrogativas</strong> dos <strong>policiais-militares</strong> da <strong>Polícia Militar do Maranhão</strong>.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Este artigo inaugural define o <strong>objeto e o âmbito de aplicação do Estatuto</strong>. A norma é clara: a lei regula CINCO aspectos essenciais da vida funcional do policial-militar. <strong>Situação</strong> diz respeito à posição funcional (ativa, reserva, reformado). <strong>Obrigações</strong> são os deveres impostos pela lei. <strong>Direitos</strong> são as prerrogativas de natureza funcional, patrimonial e social. <strong>Deveres</strong> abrangem as condutas exigidas pela deontologia militar. <strong>Prerrogativas</strong> são privilégios próprios da função. O artigo deixa claro que o destinatário da norma é o <strong>policial-militar da PMMA</strong>, não abrangendo os servidores civis.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>O Soldado PM Rafael foi notificado sobre uma punição disciplinar. Ao questionar a penalidade, seu advogado invoca o Estatuto para demonstrar que o procedimento adotado viola os direitos do militar. O art. 1º legitima essa invocação: é exatamente o Estatuto que regula os <strong>direitos e deveres</strong> do policial-militar da PMMA em todas as circunstâncias funcionais.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">5 OBJETOS: <mark>SITUAÇÃO</mark> · <mark>OBRIGAÇÕES</mark> · <mark>DIREITOS</mark> · <mark>DEVERES</mark> · <mark>PRERROGATIVAS</mark></div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca CEBRASPE pode tentar afirmar que o Estatuto regula <strong>apenas os direitos</strong> dos policiais-militares, omitindo deveres, obrigações ou prerrogativas. Também pode trocar "policiais-militares" por "servidores civis". Memorize os 5 objetos — a banca pode excluir um deles para tornar a assertiva errada.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Quais são os 5 objetos regulados pelo Estatuto no art. 1º?</li>
+            <li>O Estatuto regula a situação funcional dos policiais-militares?</li>
+            <li>O art. 1º se aplica a servidores civis da PMMA?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 2 -->
+    <div class="art-card" id="art2">
+      <div class="art-card-head">
+        <span class="art-num">Art. 2º</span>
+        <span class="art-title-text">Natureza Jurídica — Servidores Públicos Militares · Situações · Expressões Equivalentes</span>
+        <button class="btn-estudado" id="btn-art2" onclick="marcarEstudado('art2')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 2º - Os integrantes da Polícia Militar constituem a categoria de <strong>Servidores Públicos Militares do Estado</strong>.</p>
+
+            <p class="par">§ 1º - São equivalentes as expressões <strong>"servidor público militar estadual"</strong>, <strong>"servidor público militar"</strong>, <strong>"militar"</strong>, <strong>"policial-militar"</strong> e <strong>"servidor militar do Estado"</strong> para fins deste Estatuto.</p>
+
+            <p class="par">§ 2º - Os servidores públicos militares encontram-se em uma das seguintes situações:</p>
+
+            <p class="inciso"><strong>I — na ativa:</strong></p>
+            <p class="inciso" style="padding-left:2.5rem">a) os militares de carreira;</p>
+            <p class="inciso" style="padding-left:2.5rem">b) os incluídos na Polícia Militar, voluntariamente, durante o tempo que se comprometeram a servir;</p>
+            <p class="inciso" style="padding-left:2.5rem">c) os componentes da reserva remunerada, <strong>quando convocados</strong>;</p>
+            <p class="inciso" style="padding-left:2.5rem">d) os alunos dos cursos de formação de policiais-militares;</p>
+
+            <p class="inciso" style="margin-top:.5rem"><strong>II — na inatividade:</strong></p>
+            <p class="inciso" style="padding-left:2.5rem">a) os militares na reserva remunerada sujeitos à convocação;</p>
+            <p class="inciso" style="padding-left:2.5rem">b) os reformados, por terem sido <strong>dispensados definitivamente</strong> da prestação de serviço na ativa, continuando a perceber remuneração do Estado.</p>
+
+            <p class="par">§ 3º - Militares de carreira são os que, no <strong>desempenho voluntário e permanente</strong> do serviço policial-militar, têm <strong>estabilidade assegurada ou presumida</strong>.</p>
+          </div>
+        </div>
+
+        <!-- COMPARATIVO DOUTRINÁRIO: RESERVA REMUNERADA × REFORMADO -->
+        <div class="block" style="background:#07091a;border:2px solid var(--gold);border-radius:12px;padding:1.4rem 1.5rem;margin-bottom:1.2rem">
+          <div class="block-head" style="color:var(--gold2)">⚖️ DIFERENCIAÇÃO DOUTRINÁRIA — RESERVA REMUNERADA × REFORMADO (Art. 2º, §2º, II)</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:.5rem">
+
+            <div style="background:#071a0e;border:1px solid var(--green);border-radius:10px;padding:1rem">
+              <div style="font-size:.82rem;font-weight:800;color:var(--green2);text-transform:uppercase;letter-spacing:1px;margin-bottom:.7rem">✅ RESERVA REMUNERADA</div>
+              <ul style="list-style:none;padding:0;font-size:.88rem;color:var(--text);line-height:1.8">
+                <li>🔹 Situação: <strong>inatividade</strong></li>
+                <li>🔹 Vinculação: <strong>sujeito à convocação</strong></li>
+                <li>🔹 Pode retornar à <strong>ativa quando convocado</strong></li>
+                <li>🔹 Vínculo funcional com a PM: <strong>subsiste</strong></li>
+                <li>🔹 Dispensa do serviço ativo: <strong>temporária</strong></li>
+                <li>🔹 Ao ser convocado: passa à situação de <strong>ativo</strong> (art. 2º, §2º, I, c)</li>
+              </ul>
+            </div>
+
+            <div style="background:#1a0a0a;border:1px solid var(--red);border-radius:10px;padding:1rem">
+              <div style="font-size:.82rem;font-weight:800;color:#f87171;text-transform:uppercase;letter-spacing:1px;margin-bottom:.7rem">🚫 REFORMADO</div>
+              <ul style="list-style:none;padding:0;font-size:.88rem;color:var(--text);line-height:1.8">
+                <li>🔸 Situação: <strong>inatividade</strong></li>
+                <li>🔸 Vinculação: <strong>dispensado definitivamente</strong> do serviço ativo</li>
+                <li>🔸 <strong>NÃO pode</strong> ser convocado ao serviço ativo</li>
+                <li>🔸 Continua sendo <strong>militar para todos os efeitos legais</strong></li>
+                <li>🔸 Dispensa do serviço ativo: <strong>permanente e definitiva</strong></li>
+                <li>🔸 Continua a perceber <strong>remuneração do Estado</strong> (proventos)</li>
+              </ul>
+            </div>
+
+          </div>
+          <div style="background:rgba(212,160,23,.08);border:1px solid var(--gold);border-radius:8px;padding:.8rem 1rem;margin-top:1rem;font-size:.87rem;color:var(--muted)">
+            <strong style="color:var(--gold2)">⚡ CHAVE DA DIFERENÇA:</strong> O reformado está <strong>definitivamente dispensado do serviço ativo</strong> — situação <strong>irrevogável</strong> e <strong>permanente</strong>. Atenção: ele <strong>continua sendo militar para todos os efeitos legais</strong> (sujeito à hierarquia e disciplina — art. 17, §3º), mas jamais retorna ao serviço ativo. Já a reserva remunerada é <strong>reversível</strong>: o militar pode ser convocado de volta. Ambos percebem remuneração do Estado, mas por fundamentos distintos.
+          </div>
+        </div>
+
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Este artigo define a <strong>natureza jurídica</strong> dos integrantes da PM: são <strong>Servidores Públicos Militares do Estado</strong>, distintos dos servidores civis. O <strong>§1º</strong> unifica 5 denominações — a banca pode usar qualquer uma sem criar distinção (atenção: a 5ª é "servidor <strong>militar</strong> do Estado", nunca "civil"). O <strong>§2º</strong> divide os militares em duas grandes situações: <strong>ATIVA</strong> (4 categorias) e <strong>INATIVIDADE</strong> (2 categorias).</p>
+          <p style="margin-top:.7rem">Na inatividade, há dois perfis completamente distintos: o militar da <strong>reserva remunerada</strong> mantém vínculo funcional potencial — pode ser chamado de volta; o <strong>reformado</strong> está definitivamente afastado do serviço ativo, com situação permanente e irrevogável. Essa diferença é fundamental na doutrina do Direito Militar. O <strong>§3º</strong> define militar de carreira pela tríade: desempenho <strong>voluntário</strong> + <strong>permanente</strong> + estabilidade <strong>assegurada ou presumida</strong>.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p><strong>Situação 1 — Reserva Remunerada (PODE ser convocado):</strong> O Major PM Vasconcelos encontrava-se na reserva remunerada (inatividade). Diante de uma grave crise de segurança pública, foi <strong>convocado</strong> pelo Comandante-Geral para operação especial. Nesse momento, passou imediatamente à condição de militar <strong>DA ATIVA</strong>. Encerrada a operação, retornou à reserva remunerada.</p>
+          <p style="margin-top:.8rem"><strong>Situação 2 — Reformado (NÃO pode ser convocado):</strong> O Coronel PM Rodrigues foi <strong>reformado</strong> por incapacidade física permanente. Mesmo diante de qualquer crise ou necessidade institucional, ele <strong>jamais poderá ser convocado</strong> ao serviço ativo — sua dispensa é <strong>definitiva e irreversível</strong>. Ele continua recebendo seus proventos, mas a carreira ativa está encerrada para sempre.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">ATIVA: <mark>4 tipos</mark> (carreira + voluntários + reserva convocada + alunos)<br>INATIVIDADE: <mark>2 tipos</mark> (reserva — pode ser convocada | reformado — definitivamente dispensado)<br><mark>RESERVA = reversível · REFORMADO = definitivo, irrevogável</mark></div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p><strong>Armadilha nº1 — Reserva × Ativa:</strong> reserva remunerada <em>sujeita à convocação</em> = INATIVIDADE; reserva remunerada <em>convocada</em> = ATIVA. São situações opostas com a mesma pessoa.</p>
+          <p style="margin-top:.5rem"><strong>Armadilha nº2 — Reformado × Reserva:</strong> a banca pode afirmar que o militar reformado pode ser convocado ao serviço ativo. <strong>ERRADO</strong>: o reformado está <em>definitivamente dispensado</em> — jamais pode ser convocado. Apenas a reserva remunerada admite convocação.</p>
+          <p style="margin-top:.5rem"><strong>Armadilha nº3 — Expressão equivalente:</strong> a 5ª expressão é "servidor <strong>MILITAR</strong> do Estado" — se a banca escrever "servidor <strong>civil</strong> do Estado", está errada.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Por que o militar reformado não pode ser convocado ao serviço ativo?</li>
+            <li>Qual é a diferença fundamental entre reserva remunerada e reforma?</li>
+            <li>Quem é considerado militar de carreira segundo o §3º do art. 2º?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 3 -->
+    <div class="art-card" id="art3">
+      <div class="art-card-head">
+        <span class="art-num">Art. 3º</span>
+        <span class="art-title-text">Serviço Policial-Militar — Policiamento Ostensivo e Preservação da Ordem Pública</span>
+        <button class="btn-estudado" id="btn-art3" onclick="marcarEstudado('art3')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 3º - O serviço policial-militar consiste no exercício de <strong>atividades inerentes à Polícia Militar</strong> e compreende todos os encargos previstos na legislação específica e peculiar relacionadas com o <strong>policiamento ostensivo</strong> e a <strong>preservação da ordem pública</strong>.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>O artigo define o <strong>conteúdo do serviço policial-militar</strong>. O ponto central é que o serviço consiste no exercício de atividades <strong>INERENTES</strong> à PM — ou seja, próprias, específicas, características da instituição. O artigo destaca duas finalidades essenciais da PM: <strong>policiamento ostensivo</strong> (visível, preventivo, presença nas ruas) e <strong>preservação da ordem pública</strong> (manutenção da paz e segurança social). A amplitude é ampla, abrangendo também "todos os encargos previstos na legislação específica e peculiar".</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>O Cabo PM Antônio patrulha as ruas de São Luís — exercício típico do <strong>policiamento ostensivo</strong>. Quando atende a uma ocorrência de perturbação da ordem, exerce a <strong>preservação da ordem pública</strong>. Ambas as situações constituem serviço policial-militar nos termos do art. 3º.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">Serviço PM = <mark>POLICIAMENTO OSTENSIVO</mark> + <mark>PRESERVAÇÃO DA ORDEM PÚBLICA</mark> + demais encargos legais</div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca pode afirmar que o serviço policial-militar <strong>se restringe</strong> ao policiamento ostensivo, desconsiderando a preservação da ordem pública e os demais encargos legais. Ambas as finalidades são necessárias e expressas na lei.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>O serviço policial-militar se limita apenas ao policiamento ostensivo?</li>
+            <li>O que significa "atividades inerentes à Polícia Militar"?</li>
+            <li>Qual é a diferença entre policiamento ostensivo e preservação da ordem pública?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 4 -->
+    <div class="art-card" id="art4">
+      <div class="art-card-head">
+        <span class="art-num">Art. 4º</span>
+        <span class="art-title-text">Carreira Policial-Militar — Exclusividade da Ativa · Brasileiro Nato para Oficial</span>
+        <button class="btn-estudado" id="btn-art4" onclick="marcarEstudado('art4')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 4º - A carreira policial-militar é caracterizada por <strong>atividade contínua</strong> devotada às finalidades da Polícia Militar.</p>
+
+            <p class="par">§ 1º - A carreira policial-militar é <strong>privativa dos militares da ativa</strong>, inicia-se com o <strong>ingresso na Polícia Militar</strong> e obedece à <strong>sequência de graus hierárquicos</strong>.</p>
+
+            <p class="par">§ 2º - É <strong>privativa de brasileiro nato</strong> a carreira de Oficial da Polícia Militar.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>A carreira policial-militar tem três características centrais pelo §1º: é <strong>privativa dos militares DA ATIVA</strong> (os inativos não estão em carreira ativa); <strong>inicia-se com o ingresso</strong> na PM; e obedece à <strong>sequência de graus hierárquicos</strong> (não há salto de posto). O <strong>§2º</strong> impõe exigência constitucional reforçada: a carreira de <strong>OFICIAL PM é privativa de brasileiro nato</strong> — a carreira de praça pode ser exercida por brasileiro naturalizado. Isso decorre da importância estratégica do oficialato na hierarquia militar.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>Paulo Henrique, <strong>brasileiro nato</strong>, ingressou na PM como Soldado. Com dedicação e promoções sucessivas, alcançou o posto de Tenente — percorrendo a carreira <strong>na sequência de graus hierárquicos</strong>, como exige o §1º. Sua carreira de oficial só foi possível por ser <strong>brasileiro nato</strong> (§2º). Se fosse naturalizado, poderia ser praça, mas não oficial.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text"><mark>CARREIRA = ATIVA</mark> (inatividade não tem carreira) | <mark>OFICIAL = BRASILEIRO NATO</mark> | Praça pode ser naturalizado</div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca pode afirmar que a carreira policial-militar é privativa dos militares da ativa <strong>e da inatividade</strong>. <strong>ERRADO</strong>: é privativa APENAS dos militares DA ATIVA. Outra armadilha: dizer que tanto oficial quanto praça precisam ser brasileiros natos — apenas a carreira de <strong>OFICIAL</strong> exige esse requisito.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>A carreira policial-militar é privativa de quem?</li>
+            <li>Um brasileiro naturalizado pode ser praça PM?</li>
+            <li>Por que a carreira de Oficial PM exige brasileiro nato?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 5 -->
+    <div class="art-card" id="art5">
+      <div class="art-card-head">
+        <span class="art-num">Art. 5º</span>
+        <span class="art-title-text">Expressões Equivalentes — Denominações da Polícia Militar</span>
+        <button class="btn-estudado" id="btn-art5" onclick="marcarEstudado('art5')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 5º - São equivalentes as expressões <strong>"Polícia Militar do Estado do Maranhão"</strong>, <strong>"Polícia Militar do Estado"</strong>, <strong>"Polícia Militar Estadual"</strong>, <strong>"Instituição Policial-Militar"</strong>, <strong>"Instituição Militar Estadual"</strong>, <strong>"Organização Policial-Militar"</strong>, para efeito deste Estatuto.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Assim como o art. 2º unifica as denominações do servidor militar, o art. 5º unifica as <strong>6 denominações da instituição</strong>. Para fins do Estatuto, todas essas expressões se referem à mesma <strong>Polícia Militar do Maranhão</strong>. Na prática, qualquer um desses termos pode ser usado em documentos oficiais sem distinção jurídica. Atenção: a equivalência vale <strong>para efeito deste Estatuto</strong> — expressão que pode ser explorada pela banca.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>Ao redigir documentos oficiais, o Coronel PM usa "Instituição Policial-Militar" em um ofício, enquanto a Corregedoria usa "Organização Policial-Militar" em outro. Ambos se referem à mesma instituição e têm equivalência jurídica no Estatuto. Nenhum desses termos é superior ao outro.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text"><mark>6 expressões</mark>: PM do MA · PM do Estado · PM Estadual · <mark>Instituição PM</mark> · Instituição Militar Estadual · <mark>Organização PM</mark></div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca pode incluir uma expressão inventada (ex: "Corporação Policial Estadual") ou omitir uma das 6 expressões previstas. Também pode afirmar que "Organização Policial-Militar" não é equivalente. Memorize as 6 denominações.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Quantas expressões equivalentes prevê o art. 5º para a PM?</li>
+            <li>"Corporação Policial-Militar" é uma expressão prevista no art. 5º?</li>
+            <li>A equivalência do art. 5º vale para todos os fins legais ou apenas para fins do Estatuto?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 6 -->
+    <div class="art-card" id="art6">
+      <div class="art-card-head">
+        <span class="art-num">Art. 6º</span>
+        <span class="art-title-text">Expressões Equivalentes — "Na Ativa" e Situações Equivalentes</span>
+        <button class="btn-estudado" id="btn-art6" onclick="marcarEstudado('art6')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 6º - São equivalentes as expressões <strong>"na ativa"</strong>, <strong>"da ativa"</strong>, <strong>"em serviço ativo"</strong>, <strong>"em serviço na ativa"</strong>, <strong>"em atividade"</strong> ou <strong>"em atividade policial-militar"</strong>, conferidas aos policiais-militares no desempenho de cargo, comissão, encargos, incumbência ou missão, serviço ou atividade policial-militar ou considerada de natureza policial-militar, nas Organizações Policiais Militares, bem como em outros órgãos do Estado, quando previstos em Lei ou regulamento.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Enquanto o art. 5º unifica as denominações da PM e o art. 2º unifica as denominações do militar, o art. 6º unifica as expressões que indicam o <strong>estado funcional ativo</strong> do policial-militar. São 6 expressões equivalentes para "na ativa". O artigo amplia o conceito: o militar está em serviço ativo não apenas nas OPM, mas também em <strong>outros órgãos do Estado</strong>, desde que previstos em lei ou regulamento.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>O Tenente PM Cavalcante foi cedido para trabalhar na Secretaria de Segurança Pública. Alguém questiona se ele está "na ativa". O art. 6º esclarece: como está desempenhando atividade de natureza policial-militar em órgão do Estado previsto em lei, ele está sim <strong>"em serviço ativo"</strong> — expressão equivalente a "na ativa".</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">6 expressões para "ativo": <mark>na ativa</mark> · da ativa · <mark>em serviço ativo</mark> · em serviço na ativa · <mark>em atividade</mark> · em atividade policial-militar</div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca pode afirmar que apenas é "na ativa" o militar que serve <strong>exclusivamente em OPM</strong>, excluindo os cedidos a outros órgãos do Estado. <strong>ERRADO</strong>: o artigo inclui expressamente outros órgãos do Estado quando previstos em lei ou regulamento.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Quantas expressões equivalentes a "na ativa" prevê o art. 6º?</li>
+            <li>Um militar cedido a órgão estadual fora da PM pode ser considerado "em serviço ativo"?</li>
+            <li>Qual a diferença prática entre os arts. 5º, 6º e 2º, §1º?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 7 -->
+    <div class="art-card" id="art7">
+      <div class="art-card-head">
+        <span class="art-num">Art. 7º</span>
+        <span class="art-title-text">Condição Jurídica — Fontes do Direito Militar Estadual</span>
+        <button class="btn-estudado" id="btn-art7" onclick="marcarEstudado('art7')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 7º - A condição jurídica dos servidores públicos militares é definida pelos <strong>dispositivos constitucionais</strong> que lhes forem aplicáveis, pela <strong>legislação específica</strong>, por <strong>este Estatuto</strong> e pelas <strong>leis peculiares</strong> que lhes outorguem direitos e prerrogativas e lhes imponham deveres e obrigações.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Este artigo define a <strong>hierarquia das fontes jurídicas</strong> que regulam a condição do militar estadual. São 4 fontes: 1ª) <strong>Constituição Federal</strong> (e Estadual); 2ª) <strong>Legislação específica</strong> (leis esparsas sobre matéria militar); 3ª) <strong>Este Estatuto</strong>; 4ª) <strong>Leis peculiares</strong> (que outorgam direitos/prerrogativas ou impõem deveres/obrigações). O Estatuto não é a única fonte — ele integra um conjunto normativo mais amplo, sempre subordinado à Constituição.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>Uma cláusula do Estatuto aparenta conflitar com dispositivo da Constituição Estadual. O MP questiona qual norma prevalece. O art. 7º resolve: os <strong>dispositivos constitucionais</strong> têm primazia sobre o Estatuto — a Constituição está no topo da hierarquia das fontes.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">FONTES: <mark>1º Constituição</mark> → <mark>2º Lei específica</mark> → <mark>3º Estatuto</mark> → <mark>4º Leis peculiares</mark></div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca pode sugerir que <strong>o Estatuto é a única lei</strong> que define a condição jurídica dos militares, ou que ele prevalece sobre a Constituição. <strong>AMBOS ERRADOS</strong>: o Estatuto é uma das 4 fontes, e está subordinado à Constituição.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Quais são as 4 fontes jurídicas que definem a condição dos servidores militares?</li>
+            <li>O Estatuto é a única norma que regula o policial-militar?</li>
+            <li>A Constituição Federal se aplica aos policiais-militares estaduais?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- CAPÍTULO II -->
+    <div class="chapter-header">
+      <h2>⚔ CAPÍTULO II — DA HIERARQUIA, DISCIPLINA E PRECEDÊNCIA</h2>
+      <p>Arts. 17 a 24 · Bases institucionais da Polícia Militar do Maranhão</p>
+    </div>
+
+    <!-- ART 17 -->
+    <div class="art-card" id="art17">
+      <div class="art-card-head">
+        <span class="art-num">Art. 17</span>
+        <span class="art-title-text">Hierarquia e Disciplina — Bases Institucionais da Polícia Militar</span>
+        <button class="btn-estudado" id="btn-art17" onclick="marcarEstudado('art17')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 17 - A <strong>hierarquia</strong> e a <strong>disciplina</strong> são as <strong>bases institucionais</strong> da Polícia Militar, sendo que a <strong>autoridade e a responsabilidade crescem com o grau hierárquico</strong>.</p>
+
+            <p class="par"><strong>§ 1º</strong> - A <strong>hierarquia militar</strong> é a <strong>ordenação da autoridade em níveis diferentes</strong>, observadas a subordinação em diversos postos e graduações que constituem a carreira militar.</p>
+            <p class="inciso">I — a ordenação se faz por postos e graduações, observada a <strong>antiguidade no posto ou graduação</strong>;</p>
+            <p class="inciso">II — o respeito à hierarquia é consubstanciado no <strong>espírito de acatamento à sequência da autoridade</strong>.</p>
+
+            <p class="par"><strong>§ 2º</strong> - A <strong>disciplina</strong> é a <strong>rigorosa observância e o acatamento integral</strong> às leis, regulamentos, normas e disposições que fundamentem o organismo policial-militar e coordenam o seu funcionamento regular e harmônico, traduzido pelo <strong>perfeito cumprimento do dever</strong> por parte de todos e de cada um dos integrantes da Organização Policial-Militar.</p>
+
+            <p class="par"><strong>§ 3º</strong> - A disciplina e o respeito à hierarquia devem ser mantidos em <strong>todas as circunstâncias</strong>, entre militares da <strong>ativa</strong>, da <strong>reserva remunerada</strong> e <strong>reformados</strong>.</p>
+          </div>
+        </div>
+
+        <!-- MAPA MENTAL: HIERARQUIA × DISCIPLINA -->
+        <div class="block" style="background:#07091a;border:2px solid var(--green);border-radius:12px;padding:1.5rem;margin-bottom:1.2rem">
+          <div class="block-head" style="color:var(--green2);font-size:.85rem">🗺️ MAPA MENTAL — BASES INSTITUCIONAIS DA PM (Art. 17)</div>
+
+          <!-- RAIZ -->
+          <div style="text-align:center;margin:1rem 0 1.5rem">
+            <div style="display:inline-block;background:linear-gradient(135deg,var(--green3),#0f2c1a);border:2px solid var(--green2);border-radius:10px;padding:.7rem 2rem;font-weight:900;color:var(--white);font-size:1rem;letter-spacing:1px">
+              ⚔ BASES INSTITUCIONAIS DA PM
+            </div>
+            <div style="font-size:1.5rem;color:var(--green);margin:.3rem 0">↓</div>
+            <div style="display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap">
+              <!-- HIERARQUIA -->
+              <div style="flex:1;min-width:280px;max-width:420px">
+                <div style="background:rgba(37,99,235,.12);border:2px solid var(--blue2);border-radius:10px;padding:1rem">
+                  <div style="font-size:.92rem;font-weight:900;color:var(--blue2);text-align:center;margin-bottom:.8rem;text-transform:uppercase;letter-spacing:1px">📐 HIERARQUIA (§1º)</div>
+                  <div style="font-size:.87rem;color:var(--text);text-align:center;font-style:italic;margin-bottom:1rem">Ordenação da autoridade em <strong>níveis diferentes</strong></div>
+
+                  <div style="background:rgba(37,99,235,.08);border:1px solid rgba(59,130,246,.3);border-radius:8px;padding:.8rem;margin-bottom:.7rem">
+                    <div style="font-size:.8rem;font-weight:700;color:var(--blue2);margin-bottom:.4rem">↳ Ordenação por POSTOS e GRADUAÇÕES</div>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.5rem">
+                      <div style="background:#07091a;border:1px solid var(--gold);border-radius:6px;padding:.6rem;font-size:.8rem">
+                        <div style="color:var(--gold2);font-weight:800;margin-bottom:.3rem">🎖 POSTO</div>
+                        <div style="color:var(--muted)">Grau do <strong>OFICIAL</strong></div>
+                        <div style="color:var(--muted);font-size:.75rem;margin-top:.2rem">Decreto do <strong>Governador</strong> + <strong>Carta Patente</strong></div>
+                      </div>
+                      <div style="background:#07091a;border:1px solid var(--green);border-radius:6px;padding:.6rem;font-size:.8rem">
+                        <div style="color:var(--green2);font-weight:800;margin-bottom:.3rem">🪖 GRADUAÇÃO</div>
+                        <div style="color:var(--muted)">Grau da <strong>PRAÇA</strong></div>
+                        <div style="color:var(--muted);font-size:.75rem;margin-top:.2rem">Ato do <strong>Comandante-Geral</strong></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div style="background:rgba(37,99,235,.08);border:1px solid rgba(59,130,246,.3);border-radius:8px;padding:.7rem;font-size:.8rem;color:var(--muted)">
+                    ↳ Observada a <strong>antiguidade</strong> no posto ou graduação<br>
+                    ↳ Respeito = <strong>espírito de acatamento</strong> à sequência da autoridade
+                  </div>
+                </div>
+              </div>
+
+              <!-- DISCIPLINA -->
+              <div style="flex:1;min-width:280px;max-width:420px">
+                <div style="background:rgba(220,38,38,.08);border:2px solid var(--red);border-radius:10px;padding:1rem">
+                  <div style="font-size:.92rem;font-weight:900;color:#f87171;text-align:center;margin-bottom:.8rem;text-transform:uppercase;letter-spacing:1px">⚖️ DISCIPLINA (§2º)</div>
+                  <div style="font-size:.87rem;color:var(--text);text-align:center;font-style:italic;margin-bottom:1rem"><strong>Rigorosa observância</strong> e <strong>acatamento integral</strong></div>
+
+                  <div style="background:rgba(220,38,38,.06);border:1px solid rgba(220,38,38,.3);border-radius:8px;padding:.8rem;margin-bottom:.7rem;font-size:.82rem;color:var(--muted)">
+                    ↳ Às <strong>leis, regulamentos, normas</strong> e disposições<br>
+                    ↳ Que <strong>fundamentam</strong> o organismo policial-militar<br>
+                    ↳ Que <strong>coordenam</strong> seu funcionamento regular e harmônico
+                  </div>
+
+                  <div style="background:rgba(220,38,38,.06);border:1px solid rgba(220,38,38,.3);border-radius:8px;padding:.7rem;font-size:.82rem;color:var(--muted)">
+                    ↳ Traduzida pelo <strong>perfeito cumprimento do dever</strong><br>
+                    ↳ Por parte de <strong>TODOS e de cada um</strong> dos integrantes
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ALCANCE -->
+            <div style="font-size:1.2rem;color:var(--gold);margin:.8rem 0 .4rem">↓</div>
+            <div style="background:rgba(212,160,23,.1);border:2px solid var(--gold);border-radius:10px;padding:.8rem 1.5rem;display:inline-block;font-size:.88rem;color:var(--text)">
+              <span style="color:var(--gold2);font-weight:900">§3º ALCANCE PESSOAL:</span> Ambas valem em <strong>todas as circunstâncias</strong> para → <mark>ATIVA</mark> · <mark>RESERVA REMUNERADA</mark> · <mark>REFORMADOS</mark>
+            </div>
+          </div>
+
+          <!-- ALERTA DIFERENCIAÇÃO -->
+          <div style="background:#1a0a0a;border:1px solid var(--red);border-radius:8px;padding:.9rem 1.1rem;margin-top:.5rem">
+            <div style="font-size:.8rem;font-weight:800;color:#f87171;margin-bottom:.5rem;text-transform:uppercase;letter-spacing:1px">🚨 ALERTA CEBRASPE — NÃO CONFUNDA OS CONCEITOS</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:.8rem;font-size:.83rem">
+              <div>
+                <div style="color:var(--gold2);font-weight:700;margin-bottom:.3rem">Se a banca disser que HIERARQUIA é:</div>
+                <div style="color:var(--muted);font-style:italic">"a rigorosa observância e o acatamento integral às leis..." → <strong style="color:#f87171">ERRADO!</strong> Isso é o conceito de <strong>DISCIPLINA</strong>.</div>
+              </div>
+              <div>
+                <div style="color:var(--gold2);font-weight:700;margin-bottom:.3rem">Se a banca disser que DISCIPLINA é:</div>
+                <div style="color:var(--muted);font-style:italic">"a ordenação da autoridade em níveis diferentes..." → <strong style="color:#f87171">ERRADO!</strong> Isso é o conceito de <strong>HIERARQUIA</strong>.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Este é o <strong>artigo mais importante do Capítulo II</strong>. A <strong>HIERARQUIA</strong> e a <strong>DISCIPLINA</strong> são as duas pilastras que sustentam o funcionamento de qualquer organização policial-militar. Sem hierarquia, não há cadeia de comando; sem disciplina, não há cumprimento das ordens.</p>
+          <p style="margin-top:.7rem">A <strong>HIERARQUIA</strong> (§1º) é uma ordenação <em>vertical</em> da autoridade: quanto maior o grau hierárquico (posto ou graduação), maior a autoridade E maior a responsabilidade — as duas crescem juntas, sem separação possível. A ordenação se faz pelos postos (oficiais) e graduações (praças), observando-se a antiguidade.</p>
+          <p style="margin-top:.7rem">A <strong>DISCIPLINA</strong> (§2º) não é mera obediência mecânica — é a <em>rigorosa observância e o acatamento integral</em> das normas que fundamentam e coordenam o organismo policial-militar. Traduz-se pelo <strong>perfeito cumprimento do dever</strong> por TODOS. O §3º é categórico: ambas valem em <strong>todas as circunstâncias</strong> — ativa, reserva remunerada e reformados.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>O Soldado PM Gabriel recusa uma ordem do Sargento alegando que ela seria "inconveniente". Essa atitude viola <strong>duas bases institucionais</strong> ao mesmo tempo: viola a <strong>hierarquia</strong> (o Sargento tem autoridade superior) e viola a <strong>disciplina</strong> (o perfeito cumprimento do dever exige acatamento integral das ordens legítimas da hierarquia). Nenhuma das bases pode ser violada isoladamente — atacar uma é atacar a outra.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text"><mark>HIERARQUIA</mark> = ordenação da autoridade em NÍVEIS → por POSTOS e GRADUAÇÕES<br><mark>DISCIPLINA</mark> = RIGOROSA OBSERVÂNCIA + ACATAMENTO INTEGRAL → perfeito cumprimento do dever<br><mark>Ambas valem: ATIVA + RESERVA + REFORMADOS</mark></div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p><strong>Pegadinha nº1 — CONCEITOS TROCADOS (a mais perigosa):</strong> A banca pode apresentar o conceito de DISCIPLINA e afirmar que é HIERARQUIA, ou vice-versa. Ex.: "Hierarquia é a rigorosa observância às leis..." = <strong>ERRADO</strong> (isso é disciplina). "Disciplina é a ordenação da autoridade em níveis diferentes..." = <strong>ERRADO</strong> (isso é hierarquia). Use o mapa mental acima para não errar!</p>
+          <p style="margin-top:.5rem"><strong>Pegadinha nº2 — EXCLUIR GRUPOS:</strong> afirmar que hierarquia e disciplina valem <strong>apenas entre militares da ativa</strong>. <strong>ERRADO</strong>: o §3º inclui expressamente reserva remunerada e reformados.</p>
+          <p style="margin-top:.5rem"><strong>Pegadinha nº3 — SÓ A AUTORIDADE:</strong> afirmar que apenas a autoridade cresce com o grau, omitindo a responsabilidade. <strong>ERRADO</strong>: autoridade E responsabilidade crescem juntas.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Qual é o conceito legal de HIERARQUIA? E de DISCIPLINA? Consegue diferenciar sem consultar?</li>
+            <li>O militar reformado está sujeito à hierarquia e disciplina militares?</li>
+            <li>Autoridade e responsabilidade crescem juntas com o grau hierárquico?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 18 -->
+    <div class="art-card" id="art18">
+      <div class="art-card-head">
+        <span class="art-num">Art. 18</span>
+        <span class="art-title-text">Círculos Hierárquicos — Âmbitos de Convivência e Camaradagem</span>
+        <button class="btn-estudado" id="btn-art18" onclick="marcarEstudado('art18')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 18 - <strong>Círculos hierárquicos</strong> são <strong>âmbitos de convivência entre militares da mesma categoria</strong> e têm a finalidade de desenvolver o <strong>espírito de camaradagem</strong> em ambiente de <strong>estima e confiança</strong>, <strong>sem prejuízo do respeito mútuo</strong>.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Os círculos hierárquicos são <strong>âmbitos horizontais de convivência</strong> — distinguem-se da hierarquia (que é vertical). Enquanto a hierarquia organiza a autoridade entre graus diferentes, os círculos organizam a <strong>convivência entre iguais</strong> (mesma categoria). Finalidade tripla: <strong>camaradagem</strong>, <strong>estima</strong> e <strong>confiança</strong>. Ponto crucial: <em>"sem prejuízo do respeito mútuo"</em> — os círculos não eliminam a cortesia e o respeito entre militares de categorias diferentes.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>O Clube dos Oficiais da PMMA é o espaço de convivência dos oficiais. O Rancho das Praças é o dos subtenentes, sargentos, cabos e soldados. Esses espaços representam os círculos hierárquicos — âmbitos onde militares da <strong>mesma categoria</strong> desenvolvem o espírito de camaradagem, sem que isso signifique falta de respeito em relação às outras categorias.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text"><mark>CÍRCULO</mark> = MESMA CATEGORIA = <mark>CAMARADAGEM</mark> + ESTIMA + CONFIANÇA | <mark>sem prejuízo do respeito mútuo</mark></div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p><strong>Pegadinha nº1:</strong> A banca pode confundir CÍRCULO HIERÁRQUICO com HIERARQUIA. São conceitos distintos — hierarquia é vertical (entre graus diferentes); círculo é horizontal (entre iguais). <strong>Pegadinha nº2:</strong> A banca pode afirmar que o círculo hierárquico <strong>elimina o respeito mútuo</strong> entre militares. <strong>ERRADO</strong>: a lei diz <em>"sem prejuízo do respeito mútuo"</em>.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Qual a diferença entre hierarquia e círculo hierárquico?</li>
+            <li>Os círculos hierárquicos eliminam a necessidade de respeito mútuo?</li>
+            <li>Qual é a finalidade dos círculos hierárquicos segundo o art. 18?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 19 -->
+    <div class="art-card" id="art19">
+      <div class="art-card-head">
+        <span class="art-num">Art. 19</span>
+        <span class="art-title-text">Escala Hierárquica — Posto × Graduação · Praças Especiais</span>
+        <button class="btn-estudado" id="btn-art19" onclick="marcarEstudado('art19')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI + QUADRO HIERÁRQUICO</div>
+          <div class="lei-text">
+            <p>Art. 19 - Os círculos hierárquicos e a escala hierárquica da Polícia Militar estão fixados no quadro e parágrafos seguintes:</p>
+          </div>
+          <div class="escala-wrap">
+            <table class="escala-table" style="border-radius:10px;overflow:hidden;margin:1rem 0">
+              <thead>
+                <tr>
+                  <th>Círculo</th>
+                  <th>Subcírculo / Acesso</th>
+                  <th>Graus Hierárquicos</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="esc-circulo-of" rowspan="3">Círculo de<br>Oficiais</td>
+                  <td class="esc-sub-of">Oficiais Superiores</td>
+                  <td class="esc-graus">Coronel · Tenente-Coronel · Major</td>
+                </tr>
+                <tr>
+                  <td class="esc-sub-of">Oficiais Intermediários</td>
+                  <td class="esc-graus">Capitão</td>
+                </tr>
+                <tr>
+                  <td class="esc-sub-of">Oficiais Subalternos</td>
+                  <td class="esc-graus">Primeiro-Tenente · Segundo-Tenente</td>
+                </tr>
+                <tr>
+                  <td class="esc-circulo-pe" rowspan="2">Círculo de<br>Praças Especiais</td>
+                  <td class="esc-sub-pe">Frequentam o Círculo de Oficiais Subalternos</td>
+                  <td class="esc-graus">Aspirante-a-Oficial</td>
+                </tr>
+                <tr>
+                  <td class="esc-sub-pe">Acesso excepcional / reuniões sociais ao Círculo de Subalternos</td>
+                  <td class="esc-graus">Cadete</td>
+                </tr>
+                <tr>
+                  <td class="esc-circulo-pr" rowspan="4">Círculo de<br>Praças</td>
+                  <td class="esc-sub-pr">Círculo de Subtenentes e Sargentos</td>
+                  <td class="esc-graus">Subtenente · 1º Sargento · 2º Sargento · 3º Sargento</td>
+                </tr>
+                <tr>
+                  <td class="esc-sub-pr">Círculo de Cabos e Soldados</td>
+                  <td class="esc-graus">Cabo · Soldado</td>
+                </tr>
+                <tr>
+                  <td class="esc-sub-pr">Acesso excepcional ao Círculo de Subtenentes e Sargentos</td>
+                  <td class="esc-graus">Alunos do Curso de Formação de Sargentos</td>
+                </tr>
+                <tr>
+                  <td class="esc-sub-pr">Frequentam o Círculo de Cabos e Soldados</td>
+                  <td class="esc-graus">Alunos do Curso de Formação de Cabos e Soldados</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="lei-text" style="margin-top:1rem">
+            <p class="par">§ 1º - <strong>Posto</strong> é o grau hierárquico do <strong>oficial</strong>, conferido por <strong>decreto do Governador do Estado</strong> e confirmado em <strong>Carta Patente</strong>.</p>
+
+            <p class="par">§ 2º - <strong>Graduação</strong> é o grau hierárquico da <strong>praça</strong>, conferido por <strong>ato do Comandante-Geral</strong> da Polícia Militar.</p>
+
+            <p class="par">§ 3º - Os <strong>Aspirante-a-Oficial</strong> e os <strong>Cadetes</strong> são denominados <strong>Praças Especiais</strong>.</p>
+
+            <p class="par">§ 4º - A todos os postos e graduações será acrescida a designação do seu respectivo quadro.</p>
+
+            <p class="par">§ 5º - Os graus hierárquicos inicial e final dos diversos quadros e qualificação serão fixados separadamente para cada caso, em <strong>lei específica</strong>.</p>
+
+            <p class="par">§ 6º - Sempre que o militar da <strong>reserva remunerada ou reformado</strong> fizer uso do posto ou graduação, deverá fazê-lo <strong>mencionando essa situação</strong>.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Artigo central da estrutura hierárquica. A distinção <strong>POSTO × GRADUAÇÃO</strong> é fundamental: <strong>POSTO</strong> = grau do OFICIAL, conferido pelo GOVERNADOR + CARTA PATENTE. <strong>GRADUAÇÃO</strong> = grau da PRAÇA, conferida pelo COMANDANTE-GERAL. As <strong>Praças Especiais</strong> (Aspirante e Cadetes) ocupam posição intermediária — são praças por denominação, mas frequentam o círculo de oficiais subalternos. O §6º cria obrigação para inativos: ao usar posto/graduação, devem mencionar a condição de reserva ou reformado.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>O Governador do Estado assina <strong>decreto</strong> promovendo o Capitão Lima ao posto de Major. A promoção é confirmada em <strong>Carta Patente</strong>. Paralelamente, o <strong>Comandante-Geral</strong> emite ato promovendo o Cabo Souza ao grau de 3º Sargento. Vemos aqui a diferença: Governador → posto (oficial) com Carta Patente; Comandante-Geral → graduação (praça).</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text"><mark>POSTO</mark> = OFICIAL = <mark>GOVERNADOR + CARTA PATENTE</mark> | <mark>GRADUAÇÃO</mark> = PRAÇA = <mark>COMANDANTE-GERAL</mark> | Praças Especiais = Aspirante + Cadetes</div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p><strong>A inversão mais cobrada:</strong> "Graduação é o grau do oficial conferido pelo Governador" = <strong>ERRADO</strong>. "Posto é o grau da praça conferido pelo Comandante-Geral" = <strong>ERRADO</strong>. Memorize: P de POSTO = P de POsto Oficial; G de GRADUAÇÃO = G de (pra)Ça Geral. A banca também pode omitir a "Carta Patente" ou trocar o Governador pelo Comandante-Geral.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Qual autoridade confere o posto de oficial PM?</li>
+            <li>Quem são as "praças especiais"?</li>
+            <li>O que o militar reformado deve fazer ao usar seu posto/graduação?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 20 -->
+    <div class="art-card" id="art20">
+      <div class="art-card-head">
+        <span class="art-num">Art. 20</span>
+        <span class="art-title-text">Precedência Hierárquica — Posto/Graduação e Antiguidade</span>
+        <button class="btn-estudado" id="btn-art20" onclick="marcarEstudado('art20')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 20 - A precedência hierárquica é regulada:</p>
+
+            <p class="inciso">I — pelo <strong>posto ou graduação</strong>;</p>
+
+            <p class="inciso">II — pela <strong>antiguidade no posto ou graduação</strong>, salvo quando ocorrer <strong>precedência funcional</strong>, estabelecida em lei.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>O artigo estabelece os dois critérios de <strong>precedência hierárquica</strong> em ordem de importância: 1º) quem tem <strong>posto ou graduação superior</strong> tem precedência (um Major precede um Capitão); 2º) entre militares do <strong>mesmo posto ou graduação</strong>, precede o mais <strong>antigo</strong> no posto/graduação. Há exceção: a <strong>precedência funcional estabelecida em lei</strong> pode alterar essa regra — uma autoridade pode ter precedência funcional independentemente do grau hierárquico.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>Em uma reunião estão dois Capitães: Cap. Ferreira (promovido há 5 anos) e Cap. Nascimento (promovido há 2 semanas). Pelo art. 20, ambos têm o mesmo posto (Capitão), então aplica-se o 2º critério: <strong>antiguidade</strong>. Cap. Ferreira, mais antigo no posto, tem precedência hierárquica sobre Cap. Nascimento.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">PRECEDÊNCIA: <mark>1º POSTO/GRADUAÇÃO</mark> → <mark>2º ANTIGUIDADE</mark> | Exceção: <mark>precedência funcional em lei</mark></div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca pode afirmar que a precedência é regulada <strong>apenas pelo posto ou graduação</strong>, omitindo a antiguidade. Ou pode inverter os critérios, colocando a antiguidade como critério principal. Ou pode omitir a exceção da precedência funcional estabelecida em lei.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Quais são os dois critérios de precedência hierárquica?</li>
+            <li>O que é precedência funcional estabelecida em lei?</li>
+            <li>Entre dois militares de mesmo posto, quem tem precedência?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 21 -->
+    <div class="art-card" id="art21">
+      <div class="art-card-head">
+        <span class="art-num">Art. 21</span>
+        <span class="art-title-text">Antiguidade — Critérios, Concurso e Ativa × Inatividade</span>
+        <button class="btn-estudado" id="btn-art21" onclick="marcarEstudado('art21')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 21 - A antiguidade no posto ou graduação será regulada:</p>
+            <p class="inciso">I — pela <strong>data de promoção</strong>;</p>
+
+            <p class="inciso">II — pela <strong>precedência sucessiva dos graus hierárquicos anteriores</strong>;</p>
+
+            <p class="inciso">III — pela <strong>data do ingresso na Corporação</strong>;</p>
+
+            <p class="inciso">IV — pela <strong>data de nascimento</strong>.</p>
+
+            <p class="par">§ 1º - Nos casos de <strong>nomeação mediante concurso</strong>, de <strong>declaração de Aspirante-a-Oficial</strong>, de <strong>promoção à graduação de Terceiro-Sargento e Cabo</strong> e de <strong>incorporação de Soldado</strong>, prevalecerá, para efeito de antiguidade, a <strong>ordem de classificação</strong> obtida no respectivo curso ou concurso.</p>
+
+            <p class="par">§ 2º - Os Aspirantes-a-Oficial formados na Academia de Polícia Militar do Maranhão ou em outras Academias, para efeito de antiguidade, considerar-se-ão as <strong>médias obtidas nos respectivos cursos</strong> e a mesma data de declaração de Aspirante-a-Oficial.</p>
+
+            <p class="par">§ 3º - Em igualdade de posto, ou graduação, os <strong>militares da ativa têm precedência sobre os da inatividade</strong>.</p>
+
+            <p class="par">§ 4º - Em igualdade de posto ou graduação, a precedência entre militares da ativa e os da reserva remunerada, <strong>quando convocados</strong>, é definida pelo <strong>tempo de serviço no posto ou graduação</strong>.</p>
+
+            <p class="par">§ 5º - A antiguidade no posto ou graduação, para efeito de promoção, é o tempo computado dia-a-dia, no exercício de funções policiais militares ou de natureza policial militar, catalogados nos arts. 35 e 36 desta lei.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>O artigo detalha os <strong>4 critérios de antiguidade</strong> em ordem hierárquica de aplicação. A <strong>regra geral</strong> (incisos I a IV) é: data de promoção → graus anteriores → ingresso → nascimento. A <strong>regra especial do §1º</strong> é a mais cobrada: em 4 casos específicos (concurso, declaração de Aspirante, promoção a 3º Sgt/Cabo, incorporação de Soldado), prevalece a <strong>ORDEM DE CLASSIFICAÇÃO</strong> no curso/concurso — derroga os critérios gerais. O <strong>§3º</strong> é claro: ativa > inatividade no mesmo grau.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>Dois candidatos foram aprovados no mesmo concurso para Soldado PM e incorporados na mesma data. Para saber a antiguidade entre eles, aplica-se o <strong>§1º</strong>: prevalece a <strong>ordem de classificação no concurso</strong>. O 1º colocado no concurso é mais antigo, independentemente da data de nascimento ou de qualquer outro critério geral.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">GERAL: <mark>PROMOÇÃO → GRAUS ANT. → INGRESSO → NASCIMENTO</mark> | ESPECIAL (§1º): <mark>ORDEM DE CLASSIFICAÇÃO</mark> prevalece | ATIVA > INATIVIDADE (mesmo grau)</div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p><strong>Pegadinha principal:</strong> afirmar que no caso de concurso/declaração de Aspirante, prevalece a "data de promoção" ou a "data de nascimento". <strong>ERRADO</strong>: prevalece a <strong>ORDEM DE CLASSIFICAÇÃO</strong> no curso/concurso. A banca pode também colocar a data de nascimento como 1º critério geral — <strong>ERRADO</strong>: é o 4º e último critério.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Qual é o 1º critério geral de antiguidade? E o 4º?</li>
+            <li>No caso de incorporação de Soldado, qual critério de antiguidade prevalece?</li>
+            <li>Em igualdade de posto, o militar da ativa ou o reformado tem precedência?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 22 -->
+    <div class="art-card" id="art22">
+      <div class="art-card-head">
+        <span class="art-num">Art. 22</span>
+        <span class="art-title-text">Precedência das Praças Especiais e Alunos de Formação</span>
+        <button class="btn-estudado" id="btn-art22" onclick="marcarEstudado('art22')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 22 - A precedência entre as praças especiais e as demais praças é assim definida:</p>
+
+            <p class="inciso">I — os <strong>Aspirantes-a-Oficial</strong> são hierarquicamente <strong>superiores às demais praças</strong>;</p>
+
+            <p class="inciso">II — os <strong>Cadetes</strong> são hierarquicamente <strong>superiores aos Subtenentes</strong>;</p>
+
+            <p class="inciso">III — os <strong>Alunos do Curso de Formação de Sargentos</strong> têm precedência sobre os <strong>Cabos</strong>;</p>
+
+            <p class="inciso">IV — os <strong>Alunos do Curso de Formação de Cabos</strong> têm precedência sobre os demais <strong>Soldados</strong>.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Este artigo define a posição hierárquica das <strong>praças especiais e alunos de formação</strong> em relação às demais praças. A lógica é: quanto mais próximo da posição de oficial, maior a precedência. <strong>Aspirante</strong> é superior a TODAS as demais praças (incluindo Subtenente). <strong>Cadete</strong> é superior ao Subtenente (o maior grau da praça regular). <strong>Aluno CFS</strong> precede o Cabo. <strong>Aluno CFC</strong> precede os demais Soldados. Memorize a escala decrescente: Aspirante > todas praças > Cadete > Subtenente > CFS > Cabo > CFC > Soldado.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>Em uma cerimônia militar, o protocolo precisa posicionar corretamente um <strong>Cadete</strong> em relação a um <strong>Subtenente</strong> de 20 anos de serviço. Pelo art. 22, inciso II, o <strong>Cadete tem precedência hierárquica</strong> sobre o Subtenente — mesmo sendo aluno de formação, mesmo o Subtenente ter muito mais tempo de serviço. A lei é expressa nesse ponto.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text"><mark>ASPIRANTE &gt; TODAS as praças</mark> | <mark>CADETE &gt; Subtenente</mark> | <mark>CFS &gt; Cabo</mark> | <mark>CFC &gt; Soldados</mark></div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p><strong>Pegadinha nº1:</strong> afirmar que Cadetes são inferiores aos Subtenentes. <strong>ERRADO</strong>: são superiores. <strong>Pegadinha nº2:</strong> afirmar que Aspirantes são superiores apenas às Praças Especiais. <strong>ERRADO</strong>: são superiores a TODAS as demais praças. <strong>Pegadinha nº3:</strong> afirmar que Alunos CFS têm precedência sobre os Soldados (não sobre os Cabos). <strong>ERRADO</strong>: têm precedência especificamente sobre os <strong>Cabos</strong>.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>O Aspirante-a-Oficial é superior ao Subtenente?</li>
+            <li>Alunos do CFS têm precedência sobre qual graduação?</li>
+            <li>Cadete e Subtenente: quem precede quem?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 23 -->
+    <div class="art-card" id="art23">
+      <div class="art-card-head">
+        <span class="art-num">Art. 23</span>
+        <span class="art-title-text">Registro do Pessoal — Ativa e Reserva Remunerada</span>
+        <button class="btn-estudado" id="btn-art23" onclick="marcarEstudado('art23')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 23 - A Polícia Militar manterá um <strong>registro</strong> de todos os dados referentes ao pessoal da <strong>ativa</strong> e da <strong>reserva remunerada</strong> dentro dos respectivos quadros e <strong>escalas numéricas</strong>.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>Norma de <strong>gestão administrativa</strong>: a PM tem o dever de manter registro atualizado dos dados do pessoal. O artigo inclui militares da <strong>ativa</strong> e da <strong>reserva remunerada</strong>, mas <strong>não menciona os reformados</strong>. O registro é organizado por quadros e escalas numéricas, o que permite controle preciso da antiguidade e precedência de cada militar.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>A Diretoria de Pessoal da PMMA mantém sistema informatizado com todos os dados dos militares: grau hierárquico, tempo de serviço, antiguidade, promoções realizadas. Esse registro permite identificar, em qualquer momento, quem é mais antigo no posto entre dois militares — base para aplicação do art. 20 (precedência).</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">REGISTRO: <mark>ATIVA + RESERVA REMUNERADA</mark> = quadros + escalas numéricas | <mark>Reformados NÃO constam</mark> no art. 23</div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca pode afirmar que o registro do art. 23 inclui os militares <strong>reformados</strong>. <strong>ERRADO</strong>: o artigo menciona apenas ativa e reserva remunerada — os reformados não estão incluídos na redação literal do art. 23.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>O registro do art. 23 inclui militares reformados?</li>
+            <li>Qual é a finalidade prática do registro previsto no art. 23?</li>
+            <li>Como o registro se relaciona com a precedência do art. 20?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ART 24 -->
+    <div class="art-card" id="art24">
+      <div class="art-card-head">
+        <span class="art-num">Art. 24</span>
+        <span class="art-title-text">Declaração de Aspirante-a-Oficial pelo Comandante-Geral</span>
+        <button class="btn-estudado" id="btn-art24" onclick="marcarEstudado('art24')">✓ Marcar como estudado</button>
+      </div>
+      <div class="art-body">
+        <div class="block block-lei">
+          <div class="block-head">📜 LETRA DA LEI</div>
+          <div class="lei-text">
+            <p>Art. 24 - Os Cadetes são declarados <strong>Aspirantes-a-Oficial</strong> pelo <strong>Comandante-Geral da Polícia Militar do Maranhão</strong>, observado o disposto no <strong>parágrafo 2º do art. 19</strong> desta Lei.</p>
+          </div>
+        </div>
+        <div class="block block-comentario">
+          <div class="block-head">💡 COMENTÁRIO DOUTRINÁRIO</div>
+          <p>O artigo define a autoridade competente para realizar a <strong>declaração de Aspirante-a-Oficial</strong>: é o <strong>Comandante-Geral</strong> — não o Governador. Isso é diferente da concessão de postos de oficiais superiores (que é ato do Governador via decreto + Carta Patente). A <strong>declaração de Aspirante</strong> é ato especial que marca a transição: o Cadete (praça especial, aluno) passa a ser Aspirante-a-Oficial (também praça especial, mas já integrando o quadro de oficiais). A referência ao §2º do art. 19 regula a <strong>antiguidade</strong> dos Aspirantes pelas médias do curso.</p>
+        </div>
+        <div class="block block-situacao">
+          <div class="block-head">⚖️ SITUAÇÃO FÁTICA</div>
+          <p>Na solenidade de formatura da Academia PM do Maranhão, o <strong>Comandante-Geral</strong> declara os formandos (Cadetes) como <strong>Aspirantes-a-Oficial</strong>. A antiguidade entre eles é determinada pelas médias obtidas no curso (§2º do art. 19). Esse ato formal marca o início da trajetória rumo ao oficialato.</p>
+        </div>
+        <div class="block block-bizu">
+          <div class="block-head">🎯 BIZU DE MEMORIZAÇÃO</div>
+          <div class="bizu-text">CADETE → ASPIRANTE: declarado pelo <mark>COMANDANTE-GERAL</mark> (não pelo Governador!) | Observa §2º art. 19 (médias do curso)</div>
+        </div>
+        <div class="block block-pegadinha">
+          <div class="block-head">⚠️ PEGADINHA DE PROVA</div>
+          <p>A banca pode afirmar que os Cadetes são declarados Aspirantes pelo <strong>Governador do Estado</strong>. <strong>ERRADO</strong>: é o <strong>Comandante-Geral</strong>. O Governador confere POSTOS de oficial por decreto, mas a declaração de Aspirante é ato privativo do Comandante-Geral.</p>
+        </div>
+        <div class="block block-revisao">
+          <div class="block-head">🧠 MINI REVISÃO ATIVA</div>
+          <ol>
+            <li>Quem declara os Cadetes como Aspirantes-a-Oficial?</li>
+            <li>O Governador pode declarar Aspirantes-a-Oficial?</li>
+            <li>Qual dispositivo do art. 19 deve ser observado no art. 24 e por quê?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- END MODULE -->
+    <div style="text-align:center;padding:2rem 0">
+      <a href="https://chat.whatsapp.com/G1moloKqmqYE4gqTon3N7R?s=cl&p=i&ilr=4&amv=1" target="_blank" class="btn btn-whatsapp" style="margin-right:.5rem">💬 ENTRAR NO GRUPO PMMA</a>
+      <a href="#tabelas" class="btn btn-primary">📊 VER TABELAS COMPARATIVAS</a>
+    </div>
+  </div>
+</section>
+
+<!-- TABELAS -->
+<section id="tabelas" style="background:var(--bg2);padding:5rem 1.5rem">
+  <div style="max-width:1100px;margin:0 auto">
+    <div class="section-header">
+      <div class="section-badge">📊 TABELAS COMPARATIVAS</div>
+      <h2 class="section-title">ESQUEMATIZAÇÕES <span>PREMIUM</span></h2>
+      <p class="section-desc">Quadros comparativos profissionais para diferenciar conceitos e maximizar sua memorização antes da prova.</p>
+    </div>
+
+    <!-- TABELA 1: HIERARQUIA x DISCIPLINA -->
+    <div class="section-tables">
+      <div class="table-title">⚔ 1. HIERARQUIA × DISCIPLINA — Art. 17</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Conceito</th><th>Base Legal</th><th>O que significa</th><th>Aplicação Prática</th><th>Pegadinha CEBRASPE</th></tr></thead>
+          <tbody>
+            <tr class="row-blue"><td class="td-blue"><strong>Hierarquia</strong></td><td>Art. 17, §1º</td><td>Ordenação da autoridade em <strong>níveis diferentes</strong>, por postos e graduações, observada a antiguidade. Autoridade e responsabilidade <strong>crescem</strong> com o grau.</td><td>Coronel tem mais autoridade E mais responsabilidade que um Cabo. A ordem hierárquica deve ser respeitada em toda cadeia de comando.</td><td>A banca pode omitir a <strong>responsabilidade</strong>, dizendo que só a autoridade cresce. Ambas crescem juntas.</td></tr>
+            <tr class="row-green"><td class="td-green"><strong>Disciplina</strong></td><td>Art. 17, §2º</td><td><strong>Rigorosa observância e acatamento integral</strong> às leis, regulamentos, normas e disposições. Traduzida pelo <strong>perfeito cumprimento do dever</strong> por todos.</td><td>Soldado que cumpre integralmente o regulamento de serviço, sem questionamentos indevidos, pratica a disciplina militar.</td><td>A banca pode afirmar que a disciplina é "observância parcial" ou que vale apenas entre militares da ativa. Ambas erradas.</td></tr>
+            <tr class="row-gold"><td class="td-gold"><strong>Bases institucionais</strong></td><td>Art. 17, caput</td><td>Hierarquia E disciplina são as <strong>bases institucionais</strong> da PM. Não existe uma sem a outra.</td><td>A PM funciona graças às duas pilastras: hierarquia organiza a autoridade; disciplina garante a execução.</td><td>A banca pode afirmar que <strong>apenas a hierarquia</strong> é base institucional, omitindo a disciplina. ERRADO.</td></tr>
+            <tr><td><strong>Alcance pessoal</strong></td><td>Art. 17, §3º</td><td>Devem ser mantidas em <strong>todas as circunstâncias</strong>: militares da ativa, da reserva remunerada e <strong>reformados</strong>.</td><td>Um Coronel reformado, mesmo décadas após a aposentadoria, ainda deve respeitar a hierarquia em eventos militares.</td><td>A banca pode excluir os <strong>reformados</strong> ou a <strong>reserva remunerada</strong> do dever de manter hierarquia e disciplina. ERRADO.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TABELA 2: POSTO x GRADUAÇÃO -->
+    <div class="section-tables">
+      <div class="table-title">🎖 2. POSTO × GRADUAÇÃO — Art. 19, §§1º e 2º</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Elemento</th><th>Quem possui</th><th>Como é conferido</th><th>Exemplo</th><th>Base legal</th><th>Bizu</th></tr></thead>
+          <tbody>
+            <tr class="row-blue"><td class="td-blue"><strong>POSTO</strong></td><td><strong>OFICIAL</strong> da Polícia Militar</td><td><strong>Decreto do Governador do Estado</strong> + confirmado em <strong>Carta Patente</strong></td><td>Promoção de Capitão a Major: decreto governamental + Carta Patente emitida</td><td>Art. 19, §1º</td><td><strong>P</strong>osto = Oficial = <strong>G</strong>overnador + <strong>C</strong>arta <strong>P</strong>atente</td></tr>
+            <tr class="row-green"><td class="td-green"><strong>GRADUAÇÃO</strong></td><td><strong>PRAÇA</strong> da Polícia Militar</td><td>Ato do <strong>Comandante-Geral</strong> da Polícia Militar</td><td>Promoção de Cabo a 3º Sargento: ato administrativo do Comandante-Geral</td><td>Art. 19, §2º</td><td><strong>G</strong>raduação = Praça = <strong>C</strong>omandante-<strong>G</strong>eral</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TABELA 3: OFICIAIS x PRAÇAS -->
+    <div class="section-tables">
+      <div class="table-title">🏆 3. OFICIAIS × PRAÇAS — Art. 19</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Categoria</th><th>Círculo Hierárquico</th><th>Graus (do maior ao menor)</th><th>Característica</th><th>Exemplo prático</th></tr></thead>
+          <tbody>
+            <tr class="row-blue"><td class="td-blue" rowspan="3"><strong>OFICIAIS</strong></td><td>Superiores</td><td>Coronel · Ten-Coronel · Major</td><td rowspan="3">Grau = POSTO. Conferido pelo Governador. Carreira privativa de <strong>brasileiro nato</strong>.</td><td>Comandante Geral = Coronel</td></tr>
+            <tr class="row-blue"><td>Intermediários</td><td>Capitão</td><td>Comanda companhia</td></tr>
+            <tr class="row-blue"><td>Subalternos</td><td>1º Ten · 2º Ten</td><td>Pelotão, frações</td></tr>
+            <tr class="row-gold"><td class="td-gold" rowspan="2"><strong>PRAÇAS ESPECIAIS</strong></td><td>Frequenta Círculo Subalternos</td><td>Aspirante-a-Oficial</td><td rowspan="2">São praças, mas com status elevado. Declarados pelo Comandante-Geral.</td><td>Recém-formado da Academia PM</td></tr>
+            <tr class="row-gold"><td>Acesso excepcional ao Círculo Subalternos</td><td>Cadete</td><td>Aluno da Academia PM</td></tr>
+            <tr class="row-green"><td class="td-green" rowspan="4"><strong>PRAÇAS</strong></td><td>Subtenentes e Sargentos</td><td>Subtenente · 1º Sgt · 2º Sgt · 3º Sgt</td><td rowspan="4">Grau = GRADUAÇÃO. Conferida pelo Comandante-Geral. Pode ser brasileiro naturalizado.</td><td>Graduado encarregado de seção</td></tr>
+            <tr class="row-green"><td>Cabos e Soldados</td><td>Cabo · Soldado</td><td>Patrulheiro nas ruas</td></tr>
+            <tr class="row-green"><td>Acesso excepcional a Subten/Sgt</td><td>Aluno CFS</td><td>Em formação para Sargento</td></tr>
+            <tr class="row-green"><td>Frequenta Círculo Cabos/Soldados</td><td>Aluno CFC e Soldados</td><td>Em formação para Cabo</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TABELA 4: PRECEDENCIA x ANTIGUIDADE -->
+    <div class="section-tables">
+      <div class="table-title">📐 4. PRECEDÊNCIA × ANTIGUIDADE — Arts. 20 e 21</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Conceito</th><th>Base Legal</th><th>Critério principal</th><th>Critérios sucessivos</th><th>Exemplo prático</th><th>Pegadinha</th></tr></thead>
+          <tbody>
+            <tr class="row-blue"><td class="td-blue"><strong>PRECEDÊNCIA</strong></td><td>Art. 20</td><td>1º) Posto ou graduação<br>2º) Antiguidade</td><td>Exceção: precedência funcional em lei</td><td>Major precede o Capitão. Entre dois Capitães, o mais antigo precede.</td><td>A banca omite a antiguidade ou a exceção de precedência funcional.</td></tr>
+            <tr class="row-green"><td class="td-green"><strong>ANTIGUIDADE</strong> (critérios gerais)</td><td>Art. 21, I-IV</td><td>I) Data de promoção</td><td>II) Graus anteriores → III) Data de ingresso → IV) Data de nascimento</td><td>Dois Tenentes promovidos em datas diferentes: o promovido antes é o mais antigo.</td><td>A banca coloca "data de nascimento" como 1º critério. É o 4º.</td></tr>
+            <tr class="row-gold"><td class="td-gold"><strong>ANTIGUIDADE</strong> (regra especial — §1º)</td><td>Art. 21, §1º</td><td>Ordem de classificação no curso/concurso</td><td>Aplica-se em: nomeação por concurso, declaração de Aspirante, promoção a 3º Sgt/Cabo, incorporação de Soldado</td><td>Concurso para Soldado: 1º colocado é mais antigo que o 2º, mesmo que nascidos no mesmo dia.</td><td>A banca troca "ordem de classificação" por "data de promoção" nesses casos especiais.</td></tr>
+            <tr><td><strong>ATIVA vs INATIVIDADE</strong></td><td>Art. 21, §3º</td><td>Militares da ativa precedem os da inatividade em igualdade de posto/graduação</td><td>Exceção: reserva remunerada convocada — usa tempo de serviço no posto (§4º)</td><td>Coronel da ativa precede Coronel reformado.</td><td>A banca pode inverter: dizer que o reformado precede o da ativa.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TABELA 5: PRAÇAS ESPECIAIS x DEMAIS -->
+    <div class="section-tables">
+      <div class="table-title">⭐ 5. PRAÇAS ESPECIAIS × DEMAIS PRAÇAS — Art. 22</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Praça Especial / Aluno</th><th>Precedência hierárquica sobre...</th><th>Base legal</th><th>Observação</th></tr></thead>
+          <tbody>
+            <tr class="row-gold"><td class="td-gold"><strong>Aspirante-a-Oficial</strong></td><td>Superiores às <strong>demais praças</strong> (incluindo Subtenentes)</td><td>Art. 22, I</td><td>O mais elevado das praças especiais — fronteira com o oficialato</td></tr>
+            <tr class="row-gold"><td class="td-gold"><strong>Cadete</strong></td><td>Superior hierarquicamente aos <strong>Subtenentes</strong></td><td>Art. 22, II</td><td>Aluno da Academia PM; inferior ao Aspirante, superior ao Subtenente</td></tr>
+            <tr class="row-green"><td class="td-green"><strong>Aluno do CFS</strong> (Curso de Form. de Sargentos)</td><td>Precedência sobre os <strong>Cabos</strong></td><td>Art. 22, III</td><td>Em formação para Sargento; superior ao Cabo, inferior ao 3º Sargento</td></tr>
+            <tr class="row-green"><td class="td-green"><strong>Aluno do CFC</strong> (Curso de Form. de Cabos)</td><td>Precedência sobre os demais <strong>Soldados</strong></td><td>Art. 22, IV</td><td>Em formação para Cabo; superior ao Soldado comum</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TABELA 6: EXPRESSOES EQUIVALENTES -->
+    <div class="section-tables">
+      <div class="table-title">🔤 6. EXPRESSÕES EQUIVALENTES — Arts. 2º §1º, 5º e 6º</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Artigo</th><th>O que se refere</th><th>Expressões equivalentes</th></tr></thead>
+          <tbody>
+            <tr class="row-blue"><td class="td-blue"><strong>Art. 2º, §1º</strong></td><td>O <strong>servidor militar</strong> (pessoa)</td><td>"servidor público militar estadual" · "servidor público militar" · "militar" · "policial-militar" · "<strong>servidor <u>militar</u> do Estado</strong>"</td></tr>
+            <tr class="row-green"><td class="td-green"><strong>Art. 5º</strong></td><td>A <strong>instituição</strong> (PM)</td><td>"Polícia Militar do Estado do Maranhão" · "Polícia Militar do Estado" · "Polícia Militar Estadual" · "Instituição Policial-Militar" · "Instituição Militar Estadual" · "Organização Policial-Militar"</td></tr>
+            <tr class="row-gold"><td class="td-gold"><strong>Art. 6º</strong></td><td>O estado funcional <strong>"na ativa"</strong></td><td>"na ativa" · "da ativa" · "em serviço ativo" · "em serviço na ativa" · "em atividade" · "em atividade policial-militar"</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TABELA 7: ATIVA x INATIVIDADE -->
+    <div class="section-tables">
+      <div class="table-title">⚡ 7. ATIVA × INATIVIDADE — Art. 2º, §2º</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Situação</th><th>Quem está incluído</th><th>Base legal</th><th>Exemplo prático</th><th>Cuidado de prova</th></tr></thead>
+          <tbody>
+            <tr class="row-head"><td colspan="5" style="text-align:center">NA ATIVA — Art. 2º, §2º, I</td></tr>
+            <tr class="row-blue"><td class="td-blue">Militares de carreira</td><td>Desempenho voluntário e permanente, com estabilidade assegurada ou presumida (§3º)</td><td>Art. 2º, §2º, I, a</td><td>Coronel em atividade permanente na PM</td><td>Estabilidade pode ser assegurada OU presumida</td></tr>
+            <tr class="row-blue"><td class="td-blue">Voluntários temporários</td><td>Incluídos voluntariamente pelo tempo comprometido de serviço</td><td>Art. 2º, §2º, I, b</td><td>Soldado temporário no prazo do contrato</td><td>Apenas durante o período comprometido</td></tr>
+            <tr class="row-blue"><td class="td-blue">Reserva remunerada <strong>convocada</strong></td><td>Componentes da reserva remunerada <strong>quando convocados</strong></td><td>Art. 2º, §2º, I, c</td><td>Major da reserva convocado para operação</td><td>Atenção: CONVOCADO = ATIVA; sujeito à convocação = INATIVO</td></tr>
+            <tr class="row-blue"><td class="td-blue">Alunos de formação</td><td>Alunos dos cursos de formação de policiais-militares</td><td>Art. 2º, §2º, I, d</td><td>Cadete da Academia PM</td><td>Aluno de formação é ATIVO</td></tr>
+            <tr class="row-head"><td colspan="5" style="text-align:center">NA INATIVIDADE — Art. 2º, §2º, II</td></tr>
+            <tr class="row-green"><td class="td-green">Reserva remunerada <strong>sujeita à convocação</strong></td><td>Militares na reserva, podendo ser chamados a qualquer momento</td><td>Art. 2º, §2º, II, a</td><td>Coronel aposentado que pode ser chamado</td><td>Sujeito à convocação = INATIVO (ainda não foi convocado)</td></tr>
+            <tr class="row-green"><td class="td-green">Reformados</td><td>Definitivamente dispensados do serviço ativo, percebendo remuneração permanente</td><td>Art. 2º, §2º, II, b</td><td>Soldado PM reformado por incapacidade física</td><td>Reformado = permanente; reserva = pode ser convocada</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TABELA 8: CARREIRA -->
+    <div class="section-tables">
+      <div class="table-title">🎯 8. CARREIRA POLICIAL-MILITAR — Art. 4º</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Elemento</th><th>Regra legal</th><th>Explicação</th><th>Exemplo</th><th>Pegadinha</th></tr></thead>
+          <tbody>
+            <tr class="row-blue"><td class="td-blue"><strong>Natureza</strong></td><td>Atividade contínua devotada às finalidades da PM</td><td>Não é esporádica — exige dedicação permanente</td><td>Militar que dedica sua vida profissional à PMMA</td><td>A banca pode sugerir que é "atividade eventual"</td></tr>
+            <tr class="row-gold"><td class="td-gold"><strong>Exclusividade</strong></td><td><strong>Privativa dos militares da ativa</strong></td><td>Inatividade não é carreira ativa — reformados e reserva não estão "em carreira"</td><td>Militar reformado não está exercendo carreira policial-militar</td><td>A banca acrescenta "e da inatividade" — ERRADO</td></tr>
+            <tr class="row-green"><td class="td-green"><strong>Início</strong></td><td>Inicia-se com o <strong>ingresso na Polícia Militar</strong></td><td>O ponto de partida é o ingresso, não a formatura ou a primeira promoção</td><td>Soldado recém-incorporado já está em carreira</td><td>A banca pode dizer que começa na formatura ou primeira promoção</td></tr>
+            <tr><td><strong>Progressão</strong></td><td>Obedece à <strong>sequência de graus hierárquicos</strong></td><td>Não há salto de posto — a progressão é sequencial e gradual</td><td>Soldado → Cabo → Sargento → ... (sequência obrigatória)</td><td>A banca pode sugerir que promoções podem "saltar" graus</td></tr>
+            <tr class="row-red"><td class="td-red"><strong>Oficial PM</strong></td><td>Carreira <strong>privativa de brasileiro nato</strong></td><td>Exigência constitucional reforçada — praça pode ser naturalizado</td><td>Oficial PM deve comprovar nascimento no Brasil</td><td>Dizer que TODA carreira PM exige nato. Apenas o <strong>oficial</strong>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TABELA 9: RESUMO DOS ARTIGOS -->
+    <div class="section-tables">
+      <div class="table-title">📋 9. RESUMO — ARTIGOS 1º A 7º E 17 A 24</div>
+      <div class="table-wrap">
+        <table class="premium-table">
+          <thead><tr><th>Artigo</th><th>Tema</th><th>Ponto central</th><th>Bizu</th></tr></thead>
+          <tbody>
+            <tr><td class="td-gold"><strong>Art. 1º</strong></td><td>Objeto do Estatuto</td><td>Regula situação, obrigações, direitos, deveres e prerrogativas</td><td>5 objetos: SITUAÇÃO + OBRIGAÇÕES + DIREITOS + DEVERES + PRERROGATIVAS</td></tr>
+            <tr><td class="td-gold"><strong>Art. 2º</strong></td><td>Natureza jurídica / Situações</td><td>Servidores Públicos Militares — Ativa (4) / Inatividade (2)</td><td>Reserva convocada = ATIVA; sujeita à convocação = INATIVA</td></tr>
+            <tr><td class="td-gold"><strong>Art. 3º</strong></td><td>Serviço policial-militar</td><td>Policiamento ostensivo + preservação da ordem pública</td><td>Atividades INERENTES à PM</td></tr>
+            <tr><td class="td-gold"><strong>Art. 4º</strong></td><td>Carreira PM</td><td>Privativa da ativa; Oficial = brasileiro nato</td><td>CARREIRA = ATIVA; OFICIAL = NATO</td></tr>
+            <tr><td class="td-gold"><strong>Art. 5º</strong></td><td>Denominações da PM</td><td>6 expressões equivalentes para a instituição</td><td>PM MA / PM Estado / PM Estadual / Inst. PM / Inst. Mil. Est. / Org. PM</td></tr>
+            <tr><td class="td-gold"><strong>Art. 6º</strong></td><td>Expressões "na ativa"</td><td>6 expressões equivalentes para o estado ativo</td><td>na ativa · da ativa · em serviço ativo · em serviço na ativa · em atividade · em ativ. PM</td></tr>
+            <tr><td class="td-gold"><strong>Art. 7º</strong></td><td>Fontes jurídicas</td><td>Constituição → Lei específica → Estatuto → Leis peculiares</td><td>4 fontes — Estatuto NÃO é a única</td></tr>
+            <tr><td class="td-blue"><strong>Art. 17</strong></td><td>Hierarquia e Disciplina</td><td>Bases institucionais — valem para ativa, reserva e reformados</td><td>HIERARQUIA = NÍVEIS; DISCIPLINA = OBSERVÂNCIA RIGOROSA</td></tr>
+            <tr><td class="td-blue"><strong>Art. 18</strong></td><td>Círculos hierárquicos</td><td>Âmbitos de convivência — mesma categoria — camaradagem</td><td>CÍRCULO ≠ HIERARQUIA (horizontal vs. vertical)</td></tr>
+            <tr><td class="td-blue"><strong>Art. 19</strong></td><td>Escala / Posto / Graduação</td><td>Posto = Oficial (Governador + Carta Patente); Graduação = Praça (Comandante-Geral)</td><td>Praças Especiais = Aspirante + Cadetes</td></tr>
+            <tr><td class="td-blue"><strong>Art. 20</strong></td><td>Precedência hierárquica</td><td>Regulada por posto/graduação e antiguidade</td><td>1º POSTO/GRADUAÇÃO; 2º ANTIGUIDADE</td></tr>
+            <tr><td class="td-blue"><strong>Art. 21</strong></td><td>Antiguidade</td><td>Promoção → Graus ant. → Ingresso → Nascimento. Concurso: CLASSIFICAÇÃO</td><td>Data nascimento = 4º critério (o último!)</td></tr>
+            <tr><td class="td-blue"><strong>Art. 22</strong></td><td>Precedência praças especiais</td><td>Aspirante > todas; Cadete > Subtenente; CFS > Cabo; CFC > Soldados</td><td>Cadete SUPERA Subtenente</td></tr>
+            <tr><td class="td-blue"><strong>Art. 23</strong></td><td>Registro do pessoal</td><td>Ativa + reserva remunerada (reformados NÃO constam)</td><td>Sem reformados no art. 23</td></tr>
+            <tr><td class="td-blue"><strong>Art. 24</strong></td><td>Declaração de Aspirante</td><td>Cadetes → Aspirantes pelo COMANDANTE-GERAL (não o Governador)</td><td>Aspirante: COMANDANTE-GERAL; Posto de oficial: GOVERNADOR</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div style="text-align:center;padding:2rem 0">
+      <a href="https://chat.whatsapp.com/G1moloKqmqYE4gqTon3N7R?s=cl&p=i&ilr=4&amv=1" target="_blank" class="btn btn-whatsapp" style="margin-right:.5rem">💬 ENTRAR NO GRUPO PMMA</a>
+      <a href="#questoes" class="btn btn-gold">✏️ IR PARA QUESTÕES</a>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="questoes">
+  <div style="max-width:900px;margin:0 auto;padding:5rem 1.5rem">
+    <div class="section-header">
+      <div class="section-badge">✏️ QUESTÕES CEBRASPE</div>
+      <h2 class="section-title">CERTO OU <span>ERRADO</span></h2>
+      <p class="section-desc">10 questões inéditas estilo CEBRASPE. Clique em CERTO ou ERRADO e veja o gabarito completo comentado.</p>
+    </div>
+
+    <!-- PAINEL DE DESEMPENHO -->
+    <div class="painel-desempenho">
+      <div class="painel-title">📊 PAINEL DE DESEMPENHO</div>
+      <div class="painel-stats">
+        <div class="stat-box"><div class="stat-num" id="st-total">10</div><div class="stat-label">Total</div></div>
+        <div class="stat-box"><div class="stat-num" id="st-resp">0</div><div class="stat-label">Respondidas</div></div>
+        <div class="stat-box stat-acerto"><div class="stat-num" id="st-acerto">0</div><div class="stat-label">Acertos</div></div>
+        <div class="stat-box stat-erro"><div class="stat-num" id="st-erro">0</div><div class="stat-label">Erros</div></div>
+        <div class="stat-box stat-percent"><div class="stat-num" id="st-pct">—</div><div class="stat-label">% Acerto</div></div>
+      </div>
+      <div class="classificacao-box">
+        <div class="classificacao-label">SUA CLASSIFICAÇÃO</div>
+        <div class="classificacao-valor" id="classificacao">Responda as questões para ver sua classificação</div>
+      </div>
+      <button class="btn-revisar-erros" id="btn-revisar" onclick="revisarErros()">🔁 Revisar questões erradas</button>
+    </div>
+
+    <!-- QUESTÃO 1 -->
+    <div class="q-card" id="q-1">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 01</span>
+        <span class="q-nivel-medio">Nível Médio</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">A hierarquia e a disciplina são as bases institucionais da Polícia Militar, sendo que a autoridade e a responsabilidade crescem com o grau hierárquico.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q1-c" onclick="responder(1,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q1-e" onclick="responder(1,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-1">
+          <div class="q-resultado" id="res-1"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">✅</span><p><strong>GABARITO: CERTO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 17 — A hierarquia e a disciplina são as bases institucionais da Polícia Militar, sendo que a autoridade e a responsabilidade crescem com o grau hierárquico.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> A assertiva é reprodução fiel do caput do art. 17. Hierarquia E disciplina são as bases institucionais. Autoridade E responsabilidade crescem juntas com o grau hierárquico.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> Não havia pegadinha — a assertiva é cópia literal da lei. Questão de memorização pura.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> O caput do art. 17 é a norma mais importante do Capítulo II. Memorize: HIERARQUIA + DISCIPLINA = BASES INSTITUCIONAIS. Autoridade e responsabilidade crescem JUNTAS.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> Um Coronel tem mais autoridade que um Soldado, mas também tem muito mais responsabilidade. Não existe autoridade sem responsabilidade na hierarquia militar.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> Se a banca omitir "disciplina" ou "responsabilidade", a assertiva ficará ERRADA. Fique atento a omissões.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 2 -->
+    <div class="q-card" id="q-2">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 02</span>
+        <span class="q-nivel-medio">Nível Médio</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">Posto é o grau hierárquico do oficial, conferido por decreto do Governador do Estado e confirmado em Carta Patente.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q2-c" onclick="responder(2,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q2-e" onclick="responder(2,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-2">
+          <div class="q-resultado" id="res-2"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">✅</span><p><strong>GABARITO: CERTO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 19, §1º — Posto é o grau hierárquico do oficial, conferido por decreto do Governador do Estado e confirmado em Carta Patente.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> A assertiva reproduz fielmente o §1º do art. 19. POSTO = grau do OFICIAL; conferido por DECRETO DO GOVERNADOR; confirmado em CARTA PATENTE. Todos os elementos estão corretos.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> Não havia — a assertiva é cópia literal da lei. Questão clássica de memorização.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> Diferença fundamental: POSTO = oficial; GRADUAÇÃO = praça. Quem confere o POSTO é o GOVERNADOR (não o Comandante-Geral). A Carta Patente é o documento que confirma a promoção do oficial.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> Quando o Capitão Lima é promovido a Major, o Governador do Estado assina um decreto e o novo posto é confirmado em Carta Patente — documento solene que comprova o grau hierárquico do oficial.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> POSTO = OFICIAL = GOVERNADOR = CARTA PATENTE. Qualquer troca nessa cadeia torna a questão ERRADA.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 3 -->
+    <div class="q-card" id="q-3">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 03</span>
+        <span class="q-nivel-medio">Nível Médio</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">São equivalentes as expressões "servidor público militar estadual", "servidor público militar", "militar", "policial-militar" e "servidor militar do Estado" para fins do Estatuto dos Policiais Militares.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q3-c" onclick="responder(3,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q3-e" onclick="responder(3,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-3">
+          <div class="q-resultado" id="res-3"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">✅</span><p><strong>GABARITO: CERTO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 2º, §1º — São equivalentes as expressões "servidor público militar estadual", "servidor público militar", "militar", "policial-militar" e "servidor militar do Estado" para fins deste Estatuto.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> A assertiva reproduz fielmente as 5 expressões do §1º do art. 2º. Todas são equivalentes para fins do Estatuto.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> A assertiva está correta — não havia armadilha nesta questão. Porém, atenção: a 5ª expressão é "servidor <strong>MILITAR</strong> do Estado" (não "civil"). Essa é a pegadinha que pode aparecer em outras questões.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> O art. 2º, §1º unifica 5 denominações do militar para fins jurídicos. Na prova, qualquer uma dessas 5 expressões pode ser usada sem criar distinção. O cuidado é com a 5ª: "servidor MILITAR do Estado" — nunca "servidor CIVIL".</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> Se um regulamento usa "policial-militar" e outro usa "servidor público militar estadual", ambos se referem ao mesmo sujeito para fins do Estatuto.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> Servidor nº 5 = "MILITAR do Estado". Se a banca colocar "CIVIL do Estado", a questão fica ERRADA. Guarde bem essa distinção!</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 4 -->
+    <div class="q-card" id="q-4">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 04</span>
+        <span class="q-nivel-medio">Nível Médio</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">A disciplina e o respeito à hierarquia devem ser mantidos em todas as circunstâncias apenas entre os militares da ativa, não sendo exigíveis dos militares da reserva remunerada e dos reformados.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q4-c" onclick="responder(4,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q4-e" onclick="responder(4,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-4">
+          <div class="q-resultado" id="res-4"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">❌</span><p><strong>GABARITO: ERRADO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 17, §3º — A disciplina e o respeito à hierarquia devem ser mantidos em todas as circunstâncias, entre militares da ativa, da reserva remunerada e reformados.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> O §3º do art. 17 é EXPRESSO: a disciplina e o respeito à hierarquia valem para TRÊS grupos — ativa, reserva remunerada E reformados. A assertiva exclui os dois últimos grupos, tornando-se falsa.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> A palavra <strong>"apenas"</strong> restringe indevidamente o alcance da norma. Essa é uma das pegadinhas favoritas do CEBRASPE: inserir limitação que a lei não prevê.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> O vínculo militar não termina completamente com a inatividade. Mesmo aposentado (reformado) ou na reserva, o militar continua vinculado à hierarquia e disciplina da instituição. Isso reflete a natureza especial do serviço militar.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> Um Coronel reformado há 10 anos participa de uma cerimônia militar. Ele ainda deve respeitar a hierarquia vigente, cumprimentando corretamente os militares da ativa de grau superior ao seu posto de reserva.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> Hierarquia e disciplina = ATIVA + RESERVA + REFORMADOS. Qualquer exclusão de um dos três grupos = ERRADO.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 5 -->
+    <div class="q-card" id="q-5">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 05</span>
+        <span class="q-nivel-medio">Nível Médio</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">A antiguidade no posto ou graduação será regulada, em primeiro lugar, pela data de nascimento do militar.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q5-c" onclick="responder(5,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q5-e" onclick="responder(5,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-5">
+          <div class="q-resultado" id="res-5"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">❌</span><p><strong>GABARITO: ERRADO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 21 — A antiguidade no posto ou graduação será regulada: I — pela data de promoção; II — pela precedência sucessiva dos graus hierárquicos anteriores; III — pela data do ingresso na Corporação; IV — pela data de nascimento.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> A data de nascimento é o <strong>4º e último critério</strong> de antiguidade — o critério de desempate final. O <strong>1º critério</strong> é a data de promoção. A assertiva inverssou completamente a lógica dos critérios.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> A banca pegou o último critério (data de nascimento) e o colocou como primeiro. Essa inversão de critérios é clássica no CEBRASPE.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> A lógica dos critérios vai do mais objetivo ao mais subjetivo: primeiro olha-se quem foi promovido antes (data da promoção); só se persistir o empate é que se avança para os critérios seguintes até chegar à data de nascimento.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> Dois 1ºTenentes: um promovido em março, o outro em julho do mesmo ano. O promovido em março é mais antigo — sem precisar verificar quem nasceu antes.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> PROMOÇÃO → GRAUS ANT. → INGRESSO → NASCIMENTO. A data de nascimento é sempre o ÚLTIMO recurso (critério IV).</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 6 -->
+    <div class="q-card" id="q-6">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 06</span>
+        <span class="q-nivel-medio">Nível Médio</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">Círculos hierárquicos são âmbitos de convivência entre militares da mesma categoria e têm a finalidade de desenvolver o espírito de camaradagem em ambiente de estima e confiança, sem prejuízo do respeito mútuo.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q6-c" onclick="responder(6,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q6-e" onclick="responder(6,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-6">
+          <div class="q-resultado" id="res-6"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">✅</span><p><strong>GABARITO: CERTO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 18 — Círculos hierárquicos são âmbitos de convivência entre militares da mesma categoria e têm a finalidade de desenvolver o espírito de camaradagem em ambiente de estima e confiança, sem prejuízo do respeito mútuo.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> A assertiva é reprodução literal do art. 18, incluindo todos os elementos: âmbito de convivência, mesma categoria, espírito de camaradagem, estima, confiança, sem prejuízo do respeito mútuo.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> Não havia — questão de memorização. O ponto crítico que a banca pode explorar em outras questões é a expressão "sem prejuízo do respeito mútuo". Se a banca omitir isso ou disser que os círculos eliminam o respeito mútuo, será ERRADO.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> Círculos hierárquicos são estruturas horizontais de convivência entre iguais. Não confunda com hierarquia (que é vertical). Os círculos criam um ambiente de camaradagem, mas não eliminam a cortesia e respeito entre as diferentes categorias.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> O Clube dos Oficiais é um espaço de convivência dos oficiais. Nele desenvolvem camaradagem e confiança. Mas ao encontrarem praças, ainda devem manter o respeito mútuo.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> CÍRCULO = MESMA CATEGORIA + CAMARADAGEM + ESTIMA + CONFIANÇA + sem prejuízo do RESPEITO MÚTUO.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 7 -->
+    <div class="q-card" id="q-7">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 07</span>
+        <span class="q-nivel-medio">Nível Médio</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">São equivalentes as expressões "servidor público militar estadual", "servidor público militar", "militar", "policial-militar" e "servidor civil do Estado" para fins do Estatuto dos Policiais Militares do Maranhão.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q7-c" onclick="responder(7,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q7-e" onclick="responder(7,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-7">
+          <div class="q-resultado" id="res-7"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">❌</span><p><strong>GABARITO: ERRADO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 2º, §1º — São equivalentes as expressões "servidor público militar estadual", "servidor público militar", "militar", "policial-militar" e "<strong>servidor militar do Estado</strong>" para fins deste Estatuto.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> A assertiva trocou a 5ª expressão de "servidor <strong>MILITAR</strong> do Estado" por "servidor <strong>CIVIL</strong> do Estado". Essa troca sutil torna a assertiva incorreta — "servidor civil do Estado" não consta no art. 2º, §1º.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> A banca trocou a palavra <strong>MILITAR</strong> por <strong>CIVIL</strong> na 5ª expressão. Leitura desatenta aprovaria uma assertiva absurda — servidor CIVIL não é equivalente a policial-militar!</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> As 5 expressões do §1º são todas variações do mesmo conceito: o servidor MILITAR. Nunca "civil". Policiais-militares são servidores MILITARES, com regime jurídico próprio, distinto dos servidores civis.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> Um servidor civil (técnico administrativo) que trabalha na PM não é "policial-militar" — tem regime jurídico diferente, regido pelo Estatuto dos Servidores Civis, não pelo Estatuto PM.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> A 5ª expressão é "servidor <strong>MILITAR</strong> do Estado". Se aparecer "CIVIL", está ERRADO. Leia cada palavra com atenção!</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 8 - DIFÍCIL -->
+    <div class="q-card" id="q-8">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 08</span>
+        <span class="q-nivel-dificil">🔴 Nível Difícil</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">Nos termos do Estatuto dos Policiais Militares do Maranhão, graduação é o grau hierárquico do oficial, conferido por decreto do Governador do Estado e confirmado em Carta Patente, enquanto posto é o grau hierárquico da praça, conferido por ato do Comandante-Geral da Polícia Militar.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q8-c" onclick="responder(8,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q8-e" onclick="responder(8,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-8">
+          <div class="q-resultado" id="res-8"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">❌</span><p><strong>GABARITO: ERRADO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 19, §1º — Posto é o grau hierárquico do oficial, conferido por decreto do Governador do Estado e confirmado em Carta Patente. §2º — Graduação é o grau hierárquico da praça, conferido por ato do Comandante-Geral da Polícia Militar.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> A assertiva INVERTEU completamente as definições: atribuiu ao POSTO as características da GRADUAÇÃO, e à GRADUAÇÃO as características do POSTO. Cada parte individualmente está correta, mas os conceitos estão trocados — e isso muda tudo.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> A banca trocou completamente POSTO por GRADUAÇÃO e vice-versa. A questão usa as palavras corretas (Governador, Carta Patente, Comandante-Geral) mas as associa aos sujeitos errados. É uma das pegadinhas mais difíceis — se o aluno não decorou bem, aprova por descuido.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> POSTO pertence ao OFICIAL (Governador + Carta Patente). GRADUAÇÃO pertence à PRAÇA (Comandante-Geral). Não existe "posto de praça" nem "graduação de oficial" no sistema hierárquico PM.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> O Governador nunca concede "graduação de 3º Sargento" — isso é ato do Comandante-Geral. O Comandante-Geral nunca concede "posto de Major" — isso é decreto do Governador com Carta Patente.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> P de POSTO = Oficial = gOvernador (G) + Carta Patente (CP). G de GRADUAÇÃO = Praça = Comandante-Geral (CG). Se aparecer trocado = ERRADO imediato!</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 9 - DIFÍCIL -->
+    <div class="q-card" id="q-9">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 09</span>
+        <span class="q-nivel-dificil">🔴 Nível Difícil</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">Nos casos de nomeação mediante concurso, de declaração de Aspirante-a-Oficial, de promoção à graduação de Terceiro-Sargento e Cabo e de incorporação de Soldado, prevalecerá, para efeito de antiguidade, a data de promoção e não a ordem de classificação obtida no respectivo curso ou concurso.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q9-c" onclick="responder(9,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q9-e" onclick="responder(9,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-9">
+          <div class="q-resultado" id="res-9"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">❌</span><p><strong>GABARITO: ERRADO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 21, §1º — Nos casos de nomeação mediante concurso, de declaração de Aspirante-a-Oficial, de promoção à graduação de Terceiro-Sargento e Cabo e de incorporação de Soldado, prevalecerá, para efeito de antiguidade, a <strong>ordem de classificação</strong> obtida no respectivo curso ou concurso.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> O §1º do art. 21 prevê uma EXCEÇÃO à regra geral de antiguidade. Nesses 4 casos específicos, prevalece a <strong>ORDEM DE CLASSIFICAÇÃO no curso/concurso</strong> — não a "data de promoção". A assertiva substituiu "ordem de classificação" pelo 1º critério geral (data de promoção), invertendo a regra especial.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> A banca reproduziu quase literalmente o §1º, mas trocou "ordem de classificação" por "data de promoção". Quem não leu o artigo com atenção aprova. A frase "e não a ordem de classificação" no final da assertiva confirma o erro — a lei diz exatamente o oposto.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> Atenção ao §1º do art. 21 — é uma EXCEÇÃO. Nos 4 casos listados (concurso, declaração de Aspirante, promoção a 3º Sgt/Cabo, incorporação de Soldado), a antiguidade é determinada pela CLASSIFICAÇÃO no curso/concurso, não pelos critérios gerais dos incisos I a IV.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> No concurso para Soldado PM: o 1º colocado é mais antigo que o 2º, que é mais antigo que o 3º. Essa ordem de classificação prevalece para a antiguidade, independentemente de qualquer outro critério.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> Concurso/curso + §1º = ORDEM DE CLASSIFICAÇÃO prevalece. Se a banca colocar "data de promoção" nesses casos = ERRADO!</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUESTÃO 10 - DIFÍCIL -->
+    <div class="q-card" id="q-10">
+      <div class="q-head">
+        <span class="q-num">QUESTÃO 10</span>
+        <span class="q-nivel-dificil">🔴 Nível Difícil</span>
+      </div>
+      <div class="q-body">
+        <p class="q-text">Conforme o Estatuto dos Policiais Militares do Maranhão, a carreira policial-militar é privativa dos militares da ativa e da inatividade, inicia-se com o ingresso na Polícia Militar e obedece à sequência de graus hierárquicos.</p>
+        <div class="q-btns">
+          <button class="q-btn q-btn-c" id="q10-c" onclick="responder(10,'C')">✔ CERTO</button>
+          <button class="q-btn q-btn-e" id="q10-e" onclick="responder(10,'E')">✘ ERRADO</button>
+        </div>
+        <div class="q-feedback" id="fb-10">
+          <div class="q-resultado" id="res-10"></div>
+          <div class="q-gabarito">
+            <div class="gab-item"><span class="gab-icon">❌</span><p><strong>GABARITO: ERRADO</strong></p></div>
+            <div class="gab-item"><span class="gab-icon">📖</span><p><strong>Artigo de referência:</strong><br><em class="gab-artigo">Art. 4º, §1º — A carreira policial-militar é privativa dos militares <strong>da ativa</strong>, inicia-se com o ingresso na Polícia Militar e obedece à sequência de graus hierárquicos.</em></p></div>
+            <div class="gab-item"><span class="gab-icon">🧠</span><p><strong>Motivo do gabarito:</strong> A carreira policial-militar é privativa APENAS dos militares <strong>DA ATIVA</strong>. A assertiva acrescentou "e da inatividade" — expressão que não existe no §1º do art. 4º e que transforma a afirmativa em erro.</p></div>
+            <div class="gab-item"><span class="gab-icon">⚠️</span><p><strong>Onde estava a pegadinha:</strong> Acréscimo sutil de "e da inatividade" no meio da assertiva. O restante da frase está correto (inicia com ingresso, obedece à sequência). O aluno distraído aprova porque a maior parte está certa — mas um detalhe errado invalida toda a assertiva no CEBRASPE.</p></div>
+            <div class="gab-item"><span class="gab-icon">🎯</span><p><strong>Comentário didático:</strong> Inatividade não é carreira ativa. Um militar reformado ou da reserva não está "em carreira" — sua carreira ativa foi encerrada. A carreira policial-militar é, por definição, incompatível com a inatividade.</p></div>
+            <div class="gab-item"><span class="gab-icon">📌</span><p><strong>Exemplo prático:</strong> O Coronel reformado João Silva não está mais em carreira policial-militar — ele a concluiu. A carreira pertence aos militares DA ATIVA: quem está na ativa, exercendo funções, percorrendo os graus hierárquicos.</p></div>
+            <div class="gab-item"><span class="gab-icon">🚨</span><p><strong>Bizu CEBRASPE:</strong> CARREIRA = ATIVA. Se aparecer "inatividade" junto com "carreira policial-militar" = ERRADO. A banca adora acrescentar a inatividade nesse contexto!</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;padding:2rem 0">
+      <a href="https://chat.whatsapp.com/G1moloKqmqYE4gqTon3N7R?s=cl&p=i&ilr=4&amv=1" target="_blank" class="btn btn-whatsapp" style="margin-right:.5rem">💬 ENTRAR NO GRUPO PMMA</a>
+      <a href="#revisao" class="btn btn-primary">🎯 VER REVISÃO FINAL</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVISAO FINAL -->
+<section id="revisao" style="background:var(--bg2);padding:5rem 1.5rem">
+  <div style="max-width:1100px;margin:0 auto">
+    <div class="section-header">
+      <div class="section-badge">🎯 REVISÃO FINAL</div>
+      <h2 class="section-title">REVISÃO FINAL <span>PMMA</span></h2>
+      <p class="section-desc">Checklist de domínio, 30 frases de memorização e principais pegadinhas do CEBRASPE para sua revisão derradeira.</p>
+    </div>
+
+    <div class="revisao-grid">
+      <!-- CHECKLIST -->
+      <div class="checklist-card">
+        <div class="checklist-title">☑️ CHECKLIST DE DOMÍNIO</div>
+        <div class="check-item" onclick="toggleCheck('c1')"><input type="checkbox" id="c1"><label for="c1">Sei diferenciar hierarquia e disciplina</label></div>
+        <div class="check-item" onclick="toggleCheck('c2')"><input type="checkbox" id="c2"><label for="c2">Sei diferenciar posto e graduação</label></div>
+        <div class="check-item" onclick="toggleCheck('c3')"><input type="checkbox" id="c3"><label for="c3">Sei quem confere o posto (Governador)</label></div>
+        <div class="check-item" onclick="toggleCheck('c4')"><input type="checkbox" id="c4"><label for="c4">Sei quem confere a graduação (Comandante-Geral)</label></div>
+        <div class="check-item" onclick="toggleCheck('c5')"><input type="checkbox" id="c5"><label for="c5">Sei identificar os círculos hierárquicos</label></div>
+        <div class="check-item" onclick="toggleCheck('c6')"><input type="checkbox" id="c6"><label for="c6">Sei diferenciar precedência e antiguidade</label></div>
+        <div class="check-item" onclick="toggleCheck('c7')"><input type="checkbox" id="c7"><label for="c7">Sei os 4 critérios de antiguidade em ordem</label></div>
+        <div class="check-item" onclick="toggleCheck('c8')"><input type="checkbox" id="c8"><label for="c8">Sei a regra especial do concurso (§1º art. 21)</label></div>
+        <div class="check-item" onclick="toggleCheck('c9')"><input type="checkbox" id="c9"><label for="c9">Sei a precedência das praças especiais</label></div>
+        <div class="check-item" onclick="toggleCheck('c10')"><input type="checkbox" id="c10"><label for="c10">Sei as 5 expressões equivalentes do art. 2º §1º</label></div>
+        <div class="check-item" onclick="toggleCheck('c11')"><input type="checkbox" id="c11"><label for="c11">Sei diferenciar ativa e inatividade</label></div>
+        <div class="check-item" onclick="toggleCheck('c12')"><input type="checkbox" id="c12"><label for="c12">Sei que carreira PM é privativa da ativa</label></div>
+        <div class="check-item" onclick="toggleCheck('c13')"><input type="checkbox" id="c13"><label for="c13">Sei que oficial PM exige brasileiro nato</label></div>
+        <div class="check-item" onclick="toggleCheck('c14')"><input type="checkbox" id="c14"><label for="c14">Sei os objetos do art. 1º (5 objetos)</label></div>
+        <div class="check-item" onclick="toggleCheck('c15')"><input type="checkbox" id="c15"><label for="c15">Sei que hierarquia e disciplina valem para reserva e reformados</label></div>
+      </div>
+
+      <!-- PEGADINHAS -->
+      <div style="display:flex;flex-direction:column;gap:1rem">
+        <div class="pegadinhas-card">
+          <div style="font-size:1rem;font-weight:800;color:#f87171;margin-bottom:1rem">🚨 PRINCIPAIS PEGADINHAS CEBRASPE</div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>POSTO × GRADUAÇÃO INVERTIDOS:</strong> A banca troca "posto" por "graduação" e vice-versa. Ou atribui o Governador à graduação e o Comandante-Geral ao posto.</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>EXCLUIR RESERVA/REFORMADOS:</strong> "A disciplina vale apenas entre militares da ativa". ERRADO — vale também para reserva e reformados (art. 17, §3º).</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>DATA DE NASCIMENTO COMO 1º CRITÉRIO:</strong> A data de nascimento é o 4º e último critério de antiguidade (art. 21, IV).</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>CONCURSO = ORDEM DE CLASSIFICAÇÃO:</strong> Nos casos do §1º do art. 21, prevalece a ordem de classificação — não a data de promoção.</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>CARREIRA "DA ATIVA E DA INATIVIDADE":</strong> Carreira PM é privativa APENAS dos militares da ativa (art. 4º, §1º). A banca acrescenta "e da inatividade".</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>SERVIDOR "CIVIL" DO ESTADO:</strong> A 5ª expressão do art. 2º, §1º é "servidor MILITAR do Estado" — nunca "civil".</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>CADETE INFERIOR AO SUBTENENTE:</strong> Cadetes são hierarquicamente SUPERIORES aos Subtenentes (art. 22, II).</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>ASPIRANTE DECLARADO PELO GOVERNADOR:</strong> Aspirantes são declarados pelo COMANDANTE-GERAL (art. 24), não pelo Governador.</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>RESERVA CONVOCADA = INATIVA:</strong> Reserva remunerada CONVOCADA = ATIVA. Reserva sujeita à convocação (não convocada) = INATIVA.</div></div>
+          <div class="pegad-item"><span class="pegad-icon">⚠️</span><div class="pegad-text"><strong>REGISTRO INCLUI REFORMADOS:</strong> O art. 23 menciona apenas ativa e reserva remunerada. Reformados não constam no registro do art. 23.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 30 FRASES -->
+    <div class="frases-card">
+      <div class="frases-title">💬 30 FRASES DE MEMORIZAÇÃO</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0" id="frases-grid">
+        <div class="frase-item"><span class="frase-num">01</span><div class="frase-text"><strong>Hierarquia organiza a autoridade;</strong> disciplina garante o funcionamento.</div></div>
+        <div class="frase-item"><span class="frase-num">02</span><div class="frase-text"><strong>POSTO = OFICIAL = GOVERNADOR + CARTA PATENTE.</strong></div></div>
+        <div class="frase-item"><span class="frase-num">03</span><div class="frase-text"><strong>GRADUAÇÃO = PRAÇA = COMANDANTE-GERAL.</strong> Sem Carta Patente.</div></div>
+        <div class="frase-item"><span class="frase-num">04</span><div class="frase-text"><strong>CARREIRA = ATIVA.</strong> Inatividade não tem carreira policial-militar.</div></div>
+        <div class="frase-item"><span class="frase-num">05</span><div class="frase-text"><strong>OFICIAL PM = BRASILEIRO NATO.</strong> Praça pode ser naturalizado.</div></div>
+        <div class="frase-item"><span class="frase-num">06</span><div class="frase-text">Com o grau hierárquico crescem a <strong>autoridade E a responsabilidade</strong> — juntas.</div></div>
+        <div class="frase-item"><span class="frase-num">07</span><div class="frase-text">Disciplina = <strong>rigorosa observância e acatamento integral</strong> às normas.</div></div>
+        <div class="frase-item"><span class="frase-num">08</span><div class="frase-text">Hierarquia e disciplina: <strong>ATIVA + RESERVA REMUNERADA + REFORMADOS.</strong></div></div>
+        <div class="frase-item"><span class="frase-num">09</span><div class="frase-text"><strong>Círculo hierárquico ≠ Hierarquia.</strong> Círculo é horizontal; hierarquia é vertical.</div></div>
+        <div class="frase-item"><span class="frase-num">10</span><div class="frase-text">Aspirante frequenta o círculo dos <strong>oficiais subalternos.</strong></div></div>
+        <div class="frase-item"><span class="frase-num">11</span><div class="frase-text">Cadete tem acesso <strong>excepcional</strong> ao círculo de subalternos.</div></div>
+        <div class="frase-item"><span class="frase-num">12</span><div class="frase-text">PRECEDÊNCIA: <strong>1º POSTO/GRADUAÇÃO; 2º ANTIGUIDADE.</strong> Exceção: precedência funcional.</div></div>
+        <div class="frase-item"><span class="frase-num">13</span><div class="frase-text">ANTIGUIDADE: <strong>PROMOÇÃO → GRAUS ANT. → INGRESSO → NASCIMENTO.</strong></div></div>
+        <div class="frase-item"><span class="frase-num">14</span><div class="frase-text">Concurso/declaração de Aspirante: prevalece a <strong>ORDEM DE CLASSIFICAÇÃO.</strong></div></div>
+        <div class="frase-item"><span class="frase-num">15</span><div class="frase-text"><strong>ATIVA tem precedência</strong> sobre inatividade no mesmo posto/graduação.</div></div>
+        <div class="frase-item"><span class="frase-num">16</span><div class="frase-text"><strong>ASPIRANTE &gt; todas as praças</strong> (incluindo Subtenente).</div></div>
+        <div class="frase-item"><span class="frase-num">17</span><div class="frase-text"><strong>CADETE &gt; Subtenente.</strong> Aluno supera o mais graduado das praças comuns.</div></div>
+        <div class="frase-item"><span class="frase-num">18</span><div class="frase-text"><strong>Aluno CFS &gt; Cabo.</strong> Em formação para Sargento, precede o Cabo.</div></div>
+        <div class="frase-item"><span class="frase-num">19</span><div class="frase-text"><strong>Aluno CFC &gt; demais Soldados.</strong> Em formação para Cabo, precede os Soldados.</div></div>
+        <div class="frase-item"><span class="frase-num">20</span><div class="frase-text">Cadetes são declarados Aspirantes pelo <strong>COMANDANTE-GERAL</strong> (não pelo Governador).</div></div>
+        <div class="frase-item"><span class="frase-num">21</span><div class="frase-text">Art. 2º, §1º: <strong>5 expressões equivalentes</strong> para o servidor militar estadual.</div></div>
+        <div class="frase-item"><span class="frase-num">22</span><div class="frase-text">Art. 5º: <strong>6 expressões equivalentes</strong> para a Polícia Militar.</div></div>
+        <div class="frase-item"><span class="frase-num">23</span><div class="frase-text">Art. 6º: <strong>6 expressões equivalentes</strong> para "na ativa".</div></div>
+        <div class="frase-item"><span class="frase-num">24</span><div class="frase-text">Reserva remunerada <strong>CONVOCADA = ATIVA;</strong> sujeita à convocação = INATIVA.</div></div>
+        <div class="frase-item"><span class="frase-num">25</span><div class="frase-text">Militar de carreira: <strong>voluntário + permanente + estabilidade</strong> (art. 2º, §3º).</div></div>
+        <div class="frase-item"><span class="frase-num">26</span><div class="frase-text">Serviço PM = <strong>policiamento ostensivo + preservação da ordem pública.</strong></div></div>
+        <div class="frase-item"><span class="frase-num">27</span><div class="frase-text">Carreira PM = <strong>atividade contínua</strong> devotada às finalidades da PM.</div></div>
+        <div class="frase-item"><span class="frase-num">28</span><div class="frase-text">Reserva/reformado ao usar posto/graduação deve <strong>mencionar a situação.</strong></div></div>
+        <div class="frase-item"><span class="frase-num">29</span><div class="frase-text">Precedência funcional em lei pode <strong>alterar</strong> a precedência por antiguidade.</div></div>
+        <div class="frase-item"><span class="frase-num">30</span><div class="frase-text">Art. 23: registro da PM inclui <strong>ativa + reserva remunerada</strong> (sem reformados).</div></div>
+      </div>
+    </div>
+
+    <div style="text-align:center;padding:2rem 0">
+      <a href="https://youtu.be/rMO0iAtB7F8" target="_blank" class="btn btn-youtube" style="margin-right:.5rem">▶ ASSISTIR AULA GRATUITA</a>
+      <a href="https://chat.whatsapp.com/G1moloKqmqYE4gqTon3N7R?s=cl&p=i&ilr=4&amv=1" target="_blank" class="btn btn-whatsapp">💬 ENTRAR NO GRUPO PMMA</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">@proftholiveira</div>
+    <div class="footer-sub">Material criado por <strong>Professor Thiago Oliveira</strong> para o Concurso PMMA</div>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/proftholiveira/" target="_blank">📸 Instagram</a>
+      <a href="https://youtu.be/rMO0iAtB7F8" target="_blank">▶ Aula Gratuita</a>
+      <a href="https://chat.whatsapp.com/G1moloKqmqYE4gqTon3N7R?s=cl&p=i&ilr=4&amv=1" target="_blank">💬 Grupo PMMA</a>
+      <a href="#inicio">⬆ Início</a>
+    </div>
+    <div class="footer-author">Estatuto dos Policiais Militares do Maranhão · Arts. 1º a 7º e 17 a 24<br>Material criado por <a href="https://www.instagram.com/proftholiveira/" target="_blank">@proftholiveira</a> | Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-group">
+  <button class="float-btn float-ig" title="Instagram @proftholiveira" onclick="window.open('https://www.instagram.com/proftholiveira/','_blank')">📸</button>
+  <button class="float-btn float-wa" title="Grupo de Estudos PMMA" onclick="window.open('https://chat.whatsapp.com/G1moloKqmqYE4gqTon3N7R?s=cl&p=i&ilr=4&amv=1','_blank')">💬</button>
+  <button class="float-btn float-yt" title="Assistir Aula Gratuita" onclick="window.open('https://youtu.be/rMO0iAtB7F8','_blank')">▶</button>
+</div>
+<button id="btn-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+
+<script>
+// READING PROGRESS BAR
+window.addEventListener('scroll',function(){
+  var d=document.documentElement,b=document.body;
+  var progress=(d.scrollTop||b.scrollTop)/((d.scrollHeight||b.scrollHeight)-d.clientHeight)*100;
+  document.getElementById('read-progress').style.width=Math.min(progress,100)+'%';
+  document.getElementById('btn-top').style.display=window.scrollY>400?'flex':'none';
+});
+
+// MOBILE MENU
+function toggleMenu(){
+  var m=document.getElementById('mobile-menu');
+  m.style.display=m.style.display==='block'?'none':'block';
+}
+
+// MARK STUDIED
+function marcarEstudado(id){
+  var btn=document.getElementById('btn-'+id);
+  var card=document.getElementById(id);
+  var stored=JSON.parse(localStorage.getItem('pmma_studied')||'{}');
+  if(stored[id]){
+    delete stored[id];
+    btn.classList.remove('done');
+    btn.textContent='✓ Marcar como estudado';
+    card.classList.remove('studied');
+  } else {
+    stored[id]=true;
+    btn.classList.add('done');
+    btn.textContent='✅ Estudado!';
+    card.classList.add('studied');
+  }
+  localStorage.setItem('pmma_studied',JSON.stringify(stored));
+  updateMiniNav();
+}
+
+function updateMiniNav(){
+  var stored=JSON.parse(localStorage.getItem('pmma_studied')||'{}');
+  document.querySelectorAll('#mini-nav a').forEach(function(a){
+    var href=a.getAttribute('href').replace('#','');
+    if(stored[href]){a.classList.add('studied');}
+    else{a.classList.remove('studied');}
+  });
+}
+
+// QUIZ LOGIC
+var gabaritos={1:'C',2:'C',3:'C',4:'E',5:'E',6:'C',7:'E',8:'E',9:'E',10:'E'};
+var respostas={};
+
+function responder(n,r){
+  if(respostas[n]!==undefined)return;
+  respostas[n]=r;
+  var gab=gabaritos[n];
+  var acertou=r===gab;
+  var btnC=document.getElementById('q'+n+'-c');
+  var btnE=document.getElementById('q'+n+'-e');
+  btnC.disabled=true;btnE.disabled=true;
+  if(r==='C'){
+    btnC.classList.add(acertou?'acertou-c':'errou');
+    if(!acertou)btnE.classList.add('correto-nao-escolhido');
+  } else {
+    btnE.classList.add(acertou?'acertou-e':'errou');
+    if(!acertou)btnC.classList.add('correto-nao-escolhido');
+  }
+  var fb=document.getElementById('fb-'+n);
+  var res=document.getElementById('res-'+n);
+  fb.style.display='block';
+  if(acertou){
+    res.textContent='✅ PARABÉNS! Você acertou!';
+    res.className='q-resultado acerto';
+  } else {
+    res.textContent='❌ Resposta errada. Veja o gabarito abaixo.';
+    res.className='q-resultado erro';
+  }
+  updatePainel();
+}
+
+function updatePainel(){
+  var resp=Object.keys(respostas).length;
+  var acertos=Object.values(respostas).filter(function(r,i){return r===gabaritos[Object.keys(respostas)[i]];}).length;
+  acertos=0;
+  Object.keys(respostas).forEach(function(k){if(respostas[k]===gabaritos[k])acertos++;});
+  var erros=resp-acertos;
+  var pct=resp>0?Math.round(acertos/resp*100):null;
+  document.getElementById('st-resp').textContent=resp;
+  document.getElementById('st-acerto').textContent=acertos;
+  document.getElementById('st-erro').textContent=erros;
+  document.getElementById('st-pct').textContent=pct!==null?pct+'%':'—';
+  var c='Responda as questões para ver sua classificação';
+  if(pct!==null){
+    if(pct<=39)c='🪖 Recruta em Formação';
+    else if(pct<=59)c='⚔️ Operacional em Evolução';
+    else if(pct<=79)c='🎖️ Guerreiro da Lei Seca';
+    else if(pct<=89)c='💀 Caveira da Legislação Militar';
+    else c='🏆 Tropa de Elite PMMA';
+  }
+  document.getElementById('classificacao').textContent=c;
+  var hasErrors=Object.keys(respostas).some(function(k){return respostas[k]!==gabaritos[k];});
+  document.getElementById('btn-revisar').style.display=hasErrors?'block':'none';
+}
+
+function revisarErros(){
+  Object.keys(respostas).forEach(function(k){
+    if(respostas[k]!==gabaritos[k]){
+      var el=document.getElementById('q-'+k);
+      if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
+    }
+  });
+}
+
+// CHECKLIST
+function toggleCheck(id){
+  var cb=document.getElementById(id);
+  var item=cb.parentElement;
+  var stored=JSON.parse(localStorage.getItem('pmma_checks')||'{}');
+  cb.checked=!cb.checked;
+  if(cb.checked){item.classList.add('checked');stored[id]=true;}
+  else{item.classList.remove('checked');delete stored[id];}
+  localStorage.setItem('pmma_checks',JSON.stringify(stored));
+}
+
+// INIT
+window.addEventListener('DOMContentLoaded',function(){
+  // Load studied
+  var studied=JSON.parse(localStorage.getItem('pmma_studied')||'{}');
+  Object.keys(studied).forEach(function(id){
+    var btn=document.getElementById('btn-'+id);
+    var card=document.getElementById(id);
+    if(btn){btn.classList.add('done');btn.textContent='✅ Estudado!';}
+    if(card)card.classList.add('studied');
+  });
+  updateMiniNav();
+  // Load checklist
+  var checks=JSON.parse(localStorage.getItem('pmma_checks')||'{}');
+  Object.keys(checks).forEach(function(id){
+    var cb=document.getElementById(id);
+    if(cb){
+      cb.checked=true;
+      cb.parentElement.classList.add('checked');
+    }
+  });
+  // Active nav on scroll
+  var sections=['inicio','modulo','tabelas','questoes','revisao'];
+  window.addEventListener('scroll',function(){
+    var scrollY=window.scrollY;
+    sections.forEach(function(s){
+      var el=document.getElementById(s);
+      if(!el)return;
+      var top=el.offsetTop-100;
+      var bottom=top+el.offsetHeight;
+      if(scrollY>=top&&scrollY<bottom){
+        document.querySelectorAll('.nav-links a').forEach(function(a){
+          a.classList.remove('active');
+          if(a.getAttribute('href')==='#'+s)a.classList.add('active');
+        });
+      }
+    });
+  });
+  // Mobile nav close on outside click
+  document.addEventListener('click',function(e){
+    var menu=document.getElementById('mobile-menu');
+    var ham=document.getElementById('hamburger');
+    if(menu.style.display==='block'&&!menu.contains(e.target)&&!ham.contains(e.target)){
+      menu.style.display='none';
+    }
+  });
+  // Responsive frases grid
+  if(window.innerWidth<640){
+    document.getElementById('frases-grid').style.gridTemplateColumns='1fr';
+  }
+});
+</script>
+</body>
+</html>
